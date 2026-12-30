@@ -1,0 +1,52 @@
+create or replace PROCEDURE select_CLAIMS_user (
+    p_IPAddressId IN NUMBER,
+    p_DatabaseName IN VARCHAR2,
+    P_EmployeeCode IN VARCHAR2,
+    result_cursor OUT SYS_REFCURSOR
+)
+AS
+BEGIN
+    -- Open the cursor and return the result set
+    OPEN result_cursor FOR
+        SELECT QueryAllocation.Q_ID,
+
+               QueryAllocation.FileId,
+                QueryAllocation.Ticketid,
+               B.IPAddressNo,
+               QueryAllocation.DataBaseName,
+               CASE 
+                   WHEN LENGTH(QueryAllocation.Query) > 100 THEN 
+                       SUBSTR(QueryAllocation.Query, 1, 100) || '  ........'
+                   ELSE 
+                       QueryAllocation.Query 
+               END AS Query,
+               QueryAllocation.command_type  AS Query_Type,
+
+               CASE 
+                   WHEN QueryAllocation.Status = 'P' THEN 'Pending'
+                   WHEN QueryAllocation.Status = 'A' THEN 'Approved'
+                   WHEN QueryAllocation.Status = 'R' THEN 'Rejected'
+                   ELSE 'Unknown'
+               END AS Status,
+               C.EmployeeName AS "Pending for Approval",
+               CASE 
+            WHEN QueryAllocation.Status = 'P' THEN '--'
+            WHEN QueryAllocation.Status = 'A' THEN '--'
+            WHEN QueryAllocation.Status = 'R' THEN NVL(DBMS_LOB.SUBSTR(QueryAllocation.Remark, 4000, 1), '--')
+            WHEN QueryAllocation.Status= 'E' THEN '--'
+            WHEN QueryAllocation.Status = 'C' THEN '--'
+            WHEN QueryAllocation.Status = 'RB' THEN '--'
+            WHEN QueryAllocation.Status = 'DT' THEN '--' 
+           ELSE DBMS_LOB.SUBSTR(QueryAllocation.Remark, 4000, 1)  -- Convert Remark (CLOB) to VARCHAR2 using DBMS_LOB.SUBSTR
+       END AS Remark,
+               QueryAllocation.CreatedDate
+        FROM QueryAllocation 
+        LEFT JOIN IPAddress B ON B.IPAddressId = QueryAllocation.IpAddress
+        LEFT JOIN Employee C ON C.EmployeeCode = QueryAllocation.ReportingManager
+        WHERE B.IPAddressId = p_IPAddressId
+          AND QueryAllocation.DataBaseName = p_DatabaseName
+          AND QueryAllocation.EmployeeCode = P_EmployeeCode
+          AND QueryAllocation.Status IN ('P', 'A', 'R')
+        ORDER BY QueryAllocation.Q_ID DESC,
+                 QueryAllocation.CreatedDate DESC;
+END;

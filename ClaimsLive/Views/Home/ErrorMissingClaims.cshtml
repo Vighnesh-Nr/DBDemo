@@ -1,0 +1,55 @@
+﻿
+@{
+    ViewBag.Title = "LogoutSuccessPage";
+    //Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>@ViewBag.Title</title>
+   
+    <style>
+        .success-message {
+            text-align: center;
+            font-size: 20px;
+            color: green;
+            padding: 20px;
+            border: 1px solid green;
+            background-color: #f0fff0; /* Light green background */
+            border-radius: 5px; /* Rounded corners */
+            display: inline-block;
+            TEXT-ALIGN: center;
+            /* JUSTIFY-CONTENT: center; */
+            MARGIN: 0 AUTO;
+            MARGIN-LEFT: 480PX;
+            MARGIN-TOP: 120PX;
+        /* Centering */
+        }
+
+            .success-message a {
+                color: blue;
+                text-decoration: underline; /* Styling the link */
+            }
+    </style>
+</head>
+<body>
+    <div class="container" id="divlblmsg" runat="server" style="display: @(TempData["ErrorMessage"] != null ? "block" : "none");">
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <span class="success-message">
+                @TempData["ErrorMessage"]
+                <br />
+                Click here to
+                <a href="@Url.Action("Logout", "Login")">Login Again</a> <!-- Adjust the link as needed -->
+            </span>
+        }
+    </div>
+
+ 
+
+
+</body>
+</html>

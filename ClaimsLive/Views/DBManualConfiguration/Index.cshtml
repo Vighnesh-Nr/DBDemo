@@ -1,0 +1,165 @@
+﻿@model Models.TicketDetailsModel
+
+@{
+    ViewBag.Title = "Ticket Details";
+    Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+@Html.AntiForgeryToken()
+
+<div class="justify-content-center Table_wrapper_list">
+    <center>
+        <div class="col-md-10">
+            <div class="custom-modal-wrapper">
+                <div class="modal-dialog-lg" role="document">
+                    <div class="modal-content custom--modal box_eft">
+
+                        <div class="modal-body modal-body-padding-top">
+
+                            <div class="form-title text-center">
+                                <h4 class="txt_hdr text-center">
+                                    <span>Database Configuration Details</span>
+                                </h4>
+                            </div>
+
+                            <div class="row">
+
+
+
+                                <div class="col-md-3 mb-3">
+                                    <label>Database Language</label>
+                                    @Html.TextBoxFor(m => m.DatabaseLanguageName,
+                                    new { @class = "form-control", @readonly = "readonly" })
+
+                                </div>
+
+                                <div class="col-md-3 mb-3">
+                                    <label>Ticket ID</label>
+                                    @Html.TextBoxFor(m => m.TicketId,
+                                    new { @class = "form-control", @readonly = "readonly" })
+                                    @Html.HiddenFor(m => m.TicketId, new { id = "TicketId" })
+                                </div>
+
+                                <div class="col-md-3 mb-3">
+                                    <label>Employee Code</label>
+                                    @Html.TextBoxFor(m => m.EmployeeCode,
+                                    new { @class = "form-control", @readonly = "readonly" })
+                                </div>
+
+                                <div class="col-md-3 mb-3">
+                                    <label>Command Type</label>
+                                    @Html.TextBoxFor(m => m.CommandType,
+                                    new { @class = "form-control", @readonly = "readonly" })
+                                </div>
+                                <div class="col-md-3 mb-3">
+                                    <label>IP Address</label>
+                                    @Html.TextBoxFor(m => m.IPAddress,
+                                    new { @class = "form-control", @readonly = "readonly" })
+                                </div>
+                                <div class="col-md-3 mb-3">
+                                    <label>Database Name</label>
+                                    @Html.TextBoxFor(m => m.DatabaseName,
+                                    new { @class = "form-control", @readonly = "readonly" })
+                                </div>
+
+                                <div class="col-md-3 mb-3">
+                                    <label>SID</label>
+                                    @Html.TextBoxFor(m => m.SID,
+                                    new { @class = "form-control", @readonly = "readonly" })
+                                </div>
+
+
+
+
+                                <div class="col-md-3 mb-3">
+                                    <label>Port</label>
+                                    @Html.TextBoxFor(m => m.PORT,
+                                    new { @class = "form-control", @readonly = "readonly" })
+                                </div>
+
+
+
+
+
+                                <div class="col-md-3 mb-3">
+                                    <label>Status</label>
+                                    @Html.TextBoxFor(m => m.Status,
+                                    new { @class = "form-control", @readonly = "readonly" })
+                                </div>
+
+                                @*<s></s>*@
+
+
+
+
+
+
+                                <div class="col-md-3 mb-3">
+                                    <label>Query Reason</label>
+                                    @Html.TextBoxFor(m => m.QueryReason,
+                                    new
+                                    {
+                                        @class = "form-control",
+                                        rows = "3",
+                                        @readonly = "readonly"
+                                    })
+                                </div>
+
+
+                            </div>
+
+
+
+
+
+
+                            <div class="row">
+
+                                <div class="col-md-12 mb-3">
+                                    <label>SQL Query</label>
+
+                                    @Html.TextAreaFor(m => m.Query,
+                                    new
+                                    {
+                                        @class = "query-textarea",
+                                        rows = "10",
+                                        @readonly = "readonly"
+                                    })
+                                </div>
+
+                            </div>
+
+                            <div class="col-md-12 p-3 text-center">
+
+
+
+                                <input type="button"
+                                       class="btn login_btn btn-info w-auto"
+                                       id="btnTest"
+                                       value="Test Connection" />
+
+
+                                <input type="button"
+                                       class="btn login_btn btn-success w-auto"
+                                       id="btnprocess"
+                                       value="Process" />
+
+
+
+                                <input type="button"
+                                       class="btn login_btn btn-secondary w-auto"
+                                       id="btnBack"
+                                       value="Back" />
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </center>
+</div>
+<script src="~/assets/JS/TicketDetails.js"></script>
+

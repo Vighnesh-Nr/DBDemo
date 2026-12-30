@@ -1,0 +1,87 @@
+﻿@{
+    ViewBag.Title = ViewBag.Title;
+    Layout = null;
+
+    bool isSuccess = ViewBag.Title != null &&
+                     ViewBag.Title.ToString().Equals("Success", StringComparison.OrdinalIgnoreCase);
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title</title>
+
+    <link rel="shortcut icon" href="~/assets/NEW CSS/img/favicon.png" />
+    <meta name="csp-nonce" content="@HttpContext.Current.Items["CSPNonce"]" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+
+    <script src="~/Scripts/sweetalert2@11.js"></script>
+
+    <link href="~/assets/NEW CSS/css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 col-md-8">
+
+                <div class="card logout-card shadow-lg border-0">
+                    <div class="card-body text-center py-5">
+
+                        <div class="logout-icon">
+                            @ViewBag.Icon
+                        </div>
+
+                        <h2 class="logout-title">
+                            @ViewBag.Title
+                        </h2>
+
+                        <p class="logout-text">
+                            @ViewBag.Message
+                        </p>
+
+                        <div class="alert @(isSuccess ? "alert-success" : "alert-danger") mt-4">
+
+                            <strong>
+                                @(isSuccess
+                                    ? "Operation completed successfully.              Please check the ticket status."
+                                    : "The operation could not be completed due to an error. Please check the ticket status.")
+                            </strong>
+
+                            <br />
+
+                            <span>
+                                The ticket will be closed automatically.
+                            </span>
+
+                            <br />
+
+                            <span>
+                                Please close this browser tab.
+                            </span>
+
+                            <br />
+
+                            <button type="button"
+                                    id="btnCloseTab"
+                                    class="btn @(isSuccess ? "btn-success" : "btn-danger") btn-lg rounded-pill px-5 mt-3">
+                                @(isSuccess ? "✓ Close" : "✕ Close")
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="~/assets/JS/SuccessPage.js"></script>
+
+</body>
+</html>

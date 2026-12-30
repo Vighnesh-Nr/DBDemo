@@ -1,0 +1,160 @@
+﻿
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+
+
+
+
+
+
+
+@using (Html.BeginForm("Index", "Report", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+    
+
+    <div class="justify-content-center">
+        <div id="Table_wrapper" class="Table_wrapper_list">
+            @* Use Bootstrap's d-none for hiding *@
+            <div class="modal-dialog-centered">
+                <div class="modal-content mb-5">
+                    @* margin-bottom: 50px *@
+                    <div class="modal-body pt-3">
+                        <div class="d-flex flex-column text-center">
+                            <div class="row p-3" id="tow">
+
+                                <ul class="nav nav-tabs mb-3">
+                                    <li class="nav-item">
+                                        <a class="nav-link active" id="DatabaselanguageTab">Database  Activity Report – Today</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" id="DatabasewsieTab">Database  Activity Report – All Time</a>
+                                    </li>
+                                </ul>
+                                <div class="row mb-3">
+
+                                    <div class="col-md-3">
+                                        <label class="form-label">From Date</label>
+                                        <input type="date" id="txtFromDate" class="form-control" />
+                                    </div>
+
+                                    <div class="col-md-3">
+                                        <label class="form-label">To Date</label>
+                                        <input type="date" id="txtToDate" class="form-control" />
+                                    </div>
+
+                                    <div class="col-md-2 d-flex align-items-end">
+                                        <button id="btnSearch" type="button" class="btn btn-primary w-100">
+                                            Search
+                                        </button>
+                                    </div>
+
+
+                                    <div class="col-md-2 d-flex align-items-end">
+                                        <button id="btnExport" type="button"
+                                                class="btn btn-primary w-100">
+                                            <i class="fa fa-file-excel me-1"></i> Export Excel
+                                        </button>
+                                    </div>
+
+                                </div>
+                                <div class="tab-content w-100">
+
+                                    <!-- ===================== DATABASE LANGUAGE ===================== -->
+                                    <div id="DatabaselanguageContent" class="tab-pane active">
+
+                                        <div class="card shadow-sm mb-4">
+                                            <div class="mb-3">
+                                                <h5 class="fw-bold text-primary">
+                                                    <i class="fa fa-database me-2"></i>
+                                                    Database Activity —
+                                                    <span id="lblDateContext">Database Language - Details (Today)</span>
+                                                </h5>
+                                            </div>
+                                            <div class="card-body">
+                                                <table id="grdTableDatabaselanguage"
+                                                       class="table table-bordered table-striped table-hover w-100">
+                                                    <thead id="grdTableDatabaselanguage_head"></thead>
+                                                    <tbody id="grdTableDatabaselanguage_body"></tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+
+                                        <div class="card shadow-sm">
+
+                                            <div class="mb-3">
+                                                <h5 class="fw-bold text-primary">
+                                                    <i class="fa fa-chart-bar me-2"></i>
+                                                    Database Activity —
+                                                    <span id="lblLanguageTotals">
+                                                        Database Wise  - Totals (Today)
+                                                    </span>
+                                                </h5>
+                                            </div>
+                                            <div class="card-body">
+                                                <table id="grdTotals" class="table table-bordered table-striped table-hover w-100">
+                                                    <thead id="grdTotals_head" class="table-header-primary"></thead>
+                                                    <tbody id="grdTotals_body"></tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+
+                                    <!-- ===================== DATABASE WISE ===================== -->
+                                    <div id="DatabasewsieTContent" class="tab-pane">
+
+                                        <div class="card shadow-sm mb-4">
+                                            <div class="card-header bg-dark text-white fw-bold">
+                                                Database Language – Total Summary - All time
+                                            </div>
+
+                                            <div class="card-body">
+                                                <table id="grdTableDatabasewsieT"
+                                                       class="table table-bordered table-striped table-hover w-100">
+                                                    <thead id="grdTableDatabasewsieT_head"></thead>
+                                                    <tbody id="grdTableDatabasewsieT_body"></tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+
+                                        <div class="card shadow-sm">
+                                            <div class="card-header bg-dark text-white fw-bold">
+                                                Database Wise - Totals Summary -All time
+                                            </div>
+                                            <div class="card-body">
+                                                <table id="grdDatabaselanguageTotals" class="table table-bordered table-striped table-hover w-100">
+                                                    <thead id="grdDatabaselanguageTotals_head" class="table-header-primary"></thead>
+                                                    <tbody id="grdDatabaselanguageTotals_body"></tbody>
+                                                </table>
+                                            </div>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+}
+
+
+
+
+
+<input type="hidden" id="bindUrl" value="@Url.Action("Bind", "Report")" />
+<input type="hidden" id="bindGridUrl" value="@Url.Action("BindGridPost", "Report")" />
+<input type="hidden" id="bindDBUrl" value="@Url.Action("BindDB", "Report")" />
+<input type="hidden" id="bindGridDBUrl" value="@Url.Action("BindGridPostDB", "Report")" />
+
+
+<script src="~/assets/JS/Report.js"></script>

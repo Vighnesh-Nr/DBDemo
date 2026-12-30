@@ -1,0 +1,77 @@
+﻿
+@{
+    ViewBag.Title = "ManagerViewOracle";
+    Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+<!-- Store Razor URLs in data attributes so the external JS file can read them -->
+<div id="managerViewContainer"
+     data-index-url="@Url.Action("IndexOracle", "DBManager")"
+     data-logout-url="@Url.Action("Logout", "Login")">
+
+    @using (Html.BeginForm("ManagerViewOracle", "DBManager", FormMethod.Post))
+    {
+        @Html.AntiForgeryToken()
+        //HtmlHelper.UnobtrusiveJavaScriptEnabled = false;
+
+        <div class="justify-content-center Table_wrapper_list text-center">
+            <div class="col-md-8 mx-auto">
+                <div class="modal-dialog-lg" role="document">
+                    <div class="modal-content custom--modal">
+                        <div class="modal-body pt-3">
+                            <div class="form-title text-center">
+                                <h4 class="txt_hdr text-center">
+                                    <label>Manager View</label>
+                                </h4>
+                            </div>
+                            <div class="d-flex flex-column text-center">
+                                <div class="col-md-12">
+                                    <label>Query :</label>
+                                    <textarea id="txtApprove" readonly>@Html.Raw(ViewBag.query)</textarea>
+                                </div>
+
+                                @if (ViewBag.actionType == "update")
+                                {
+                                    <div class="col-md-12">
+                                        <input type="button" class="btn login_btn btn-primary w-auto" id="btnApprove" value="Approve" />
+                                        <input type="button" class="btn login_btn btn-primary w-auto btn-back" id="btnBack" value="Back" />
+                                    </div>
+                                }
+                                else if (ViewBag.actionType == "reject")
+                                {
+                                    <div class="col-md-12">
+                                        <!-- Replaced inline styles with Bootstrap classes -->
+                                        <label class="float-left">
+                                            <span class="text-danger">*</span>
+                                            Reject Reason :
+                                        </label>
+                                        <textarea id="txtReject"></textarea>
+                                    </div>
+                                    <div class="col-md-12">
+                                        <input type="button" class="btn login_btn btn-primary w-auto" id="btnReject" value="Reject" />
+                                        <input type="button" class="btn login_btn btn-primary w-auto btn-back" id="btnBack" value="Back" />
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+
+<script src="~/assets/JS/ManagerViewOracle.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+

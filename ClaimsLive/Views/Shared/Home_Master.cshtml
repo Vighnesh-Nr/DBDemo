@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Clover Infotech </title>
+
+
+    <link rel="stylesheet" href="~/assets/NEW CSS/css/font/fonts.css">
+
+    <!-- Header -->
+    <link rel="stylesheet" href="~/assets/NEW CSS/css/header.css" />
+       <link href="~/assets/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/assets/css/atlantis.css" rel="stylesheet" />
+    <link href="~/assets/css/style.css" rel="stylesheet" />
+    <link href="~/assets/css/Loader.css" rel="stylesheet" />
+
+    <!-- All CSS Files -->
+    <link href="~/assets/DataTables/css/datatables.min.css" rel="stylesheet" />
+    <link href="~/assets/DataTables/Buttons-2.2.3/css/buttons.dataTables.min.css" rel="stylesheet" />
+    <link href="~/assets/DataTables/Select-1.4.0/css/select.bootstrap.min.css" rel="stylesheet" />
+    <link href="~/assets/DataTables/DateTime-1.1.2/css/dataTables.dateTime.min.css" rel="stylesheet" />
+
+    <script src="~/Scripts/jquery-1.10.2.min.js"></script>
+    <script src="~/Scripts/jquery.validate.min.js"></script>
+    <script src="~/Scripts/jquery.validate.unobtrusive.min.js"></script>
+
+    <script src="~/assets/DataTables/js/datatables.min.js"></script>
+    <script src="~/assets/DataTables/Buttons-2.2.3/js/dataTables.buttons.min.js"></script>
+
+
+    <script src="~/assets/login/buttons.flash.min.js"></script>
+    <script src="~/assets/login/jszip.min.js"></script>
+    <script src="~/assets/login/vfs_fonts.js"></script>
+    <script src="~/assets/login/pdfmake.min.js"></script>
+    <script src="~/assets/login/buttons.print.min.js"></script>
+
+
+
+    <script src="~/assets/login/xlsx.full.min.js"></script>
+    <script src="~/assets/login/popper.min.js"></script>
+    <script src="~/assets/login/bootstrap.min l.js"></script>
+
+    <link href="~/assets/login/fontawesome.min.css" rel="stylesheet" />
+
+    <link href="~/assets/css/Loader.css" rel="stylesheet" />
+
+
+</head>
+
+<body style="background: #fff;">
+
+
+    <!-- Main Content Section -->
+    <header class="angled-header">
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <!-- Logo -->
+                <a class="navbar-brand text-white d-flex align-items-center" href="#">
+                    <img src="~/assets/NEW CSS/img/Axis_Bank_logo.png" alt="Logo" class="mr-2 wid170">
+                </a>
+
+                <!-- Hamburger Button -->
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Collapsible Content -->
+                <div class="collapse navbar-collapse justify-content-end nav_bg" id="navbarContent">
+                    <ul class="navbar-nav ml-auto d-flex align-items-center">
+                        <li class="nav-item">
+                            <span class="nav-link d-flex align-items-center">
+                                <div class="welcome-text">
+                                    <i class="fas fa-user user_s"></i>
+                                    <span class="txt_welcome">Welcome,</span><br />
+                                    @if (Session["UserName"] != null)
+                                    {
+                                        <span class="txt_user">@Session["UserName"].ToString()</span>
+
+                                    }
+                                    else
+                                    {
+                                        <script type="text/javascript">
+                                            alert('Your Session is Expired Kindly Login first!');
+                                            window.location.href = '/Login/Index';
+                                        </script>
+                                    }
+
+                                </div>
+                                <a href="@Url.Action("Logout","Login")" class="ml-3">
+                                    <i class="fas fa-sign-out-alt signout"></i>
+                                </a>
+
+
+
+
+                                <!-- Logout with icon -->
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <body>
+
+        <!-- Main Content Section -->
+
+        <div class="content">
+            <div class="container">
+
+                @RenderBody()
+            </div>
+
+        </div>
+
+        <!-- Footer Section -->
+        <div class="footer container-fluid mt-5">
+            <div class="text-center">© Clover Infotech. All rights reserved.</div>
+        </div>
+
+        @*<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+            <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>*@
+
+
+        <script src="~/assets/login/bootstrap.min.js"></script>
+
+    </body>
+
+</html>

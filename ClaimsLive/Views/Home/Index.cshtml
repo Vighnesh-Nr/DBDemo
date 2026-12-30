@@ -1,0 +1,209 @@
+﻿@model Models.MasterDatabase
+@using Models;
+@{
+    ViewBag.Title = "New Query Raise";
+    Layout = "~/Views/Shared/_Master.cshtml";
+
+}
+
+<div class="justify-content-center Table_wrapper_list">
+    <div class="col-md-12">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content box_eft">
+                <div class="modal-body pt-3">
+
+                    <div class="form-title text-center">
+                        <h4 class="txt_hdr text-center">
+                            <label class="text-center">New Query Raise</label>
+                        </h4>
+                    </div>
+
+                    @using (Html.BeginForm("Index", "Home", FormMethod.Post, new { id = "ConfigForm" }))
+                    {
+                        @Html.AntiForgeryToken()
+
+                        <div class="d-flex flex-column text-center">
+
+                            <div class="form-group ip-address-row">
+                                <div class="ip-address-container">
+
+
+                                    <div class="ip-address-container">
+                                        <button type="button"
+                                                id="btnFindIP"
+                                                class="btn btn-info label-home btn-sm find-ip-btn">
+                                            Find My IP
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+
+                                    <label>Database Language</label>
+
+                                    @Html.DropDownList(
+                                   "DatabaseLanguageId",
+                                   ViewBag.DatabaseLanguageList as IEnumerable<SelectListItem>,
+                                   new
+                                   {
+                                       @class = "form-control",
+                                       id = "DatabaseLanguageId"
+                                   })
+
+                                </div>
+                                <label for="IPAddress">Enter IP Address:</label>
+                                <input type="text"
+                                       id="IPAddress"
+                                       name="IPAddress"
+                                       value="@ViewBag.IPAddress"
+                                       class="form-control"
+                                       maxlength="20"
+                                       autocomplete="off" />
+
+                            </div>
+
+                            <div class="form-group text-center">
+                                <input type="submit" value="Get Data" class="btn--primary" />
+                            </div>
+
+                            @if (ViewBag.DatabaseNameList != null)
+                            {
+                                <div class="form-group">
+                                    <label>Select Database</label>
+
+                                    @Html.DropDownListFor(m => m.DatabaseName,
+                                        ViewBag.DatabaseNameList as SelectList,
+                                        "-- Select Database --",
+                                        new { @class = "custom-select", id = "DatabaseName" })
+
+                                </div>
+
+                            }
+
+
+
+
+                            <div class="form-group">
+
+                                <div id="sidDiv" class="hidden">
+
+                                    <label>SID</label>
+
+                                    @Html.DropDownListFor(
+                                        m => m.SID,
+                                        Enumerable.Empty<SelectListItem>(),
+                                        "-- Select SID --",
+                                        new
+                                        {
+                                            @class = "custom-select",
+                                            id = "SID"
+                                        })
+
+                                </div>
+
+
+
+                            </div>
+
+
+
+
+
+                            <div id="buttonDiv" class="hidden">
+
+                                <button type="button" id="btnTest" class="btn btn-primary">Test</button>
+
+                                <button type="button" id="btnCreate" class="btn btn-success">Create</button>
+
+                                <button type="button" id="btnClear" class="btn btn-secondary">Clear</button>
+
+                            </div>
+
+
+
+
+
+                        </div>
+
+
+
+                    }
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade"
+     id="findIpModal"
+     tabindex="-1"
+     aria-labelledby="findIpModalLabel"
+     aria-hidden="true">
+
+    <div class="modal-dialog">
+
+        <div class="modal-content bdr-32">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title" id="findIpModalLabel">
+                    Find My IP Address
+                </h5>
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                @using (Html.BeginForm("FindIpAddress", "Home", FormMethod.Post,
+                    new { id = "findIpForm", autocomplete = "off" }))
+                {
+                    @Html.AntiForgeryToken()
+
+                    <div class="form-group mb-3">
+
+                        <label for="searchKey">
+                            Enter App Code, App Name or Primary IP
+                        </label>
+
+                        <select id="searchKey"
+                                name="searchKey"
+                                class="form-control">
+                        </select>
+
+                    </div>
+
+                    <button type="submit"
+                            class="btn btn-primary">
+
+                        Select IP
+
+                    </button>
+                }
+
+                <div id="relatedIpResult"
+                     class="mt-3 text-success fw-bold text-center">
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+@if (ViewBag.ErrorMessage != null)
+{
+    <input type="hidden"
+           id="serverError"
+           value="@Html.AttributeEncode(ViewBag.ErrorMessage.ToString())" />
+}
+
+<script src="~/assets/JS/Home.js"></script>

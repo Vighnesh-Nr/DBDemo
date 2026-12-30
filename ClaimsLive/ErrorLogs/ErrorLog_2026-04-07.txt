@@ -1,0 +1,32 @@
+---------------------- 2026-04-07 18:09:14 ----------------------
+2026-04-07 18:09:14 - Exception in Login.Login:
+Message: String was not recognized as a valid DateTime.
+StackTrace:    at System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   at System.DateTime.Parse(String s)
+   at Models.DownTimeHelper.GetStart() in E:\Axis Bank\28-08-2025 -Final\Axis\Models\DownTimeHelper.cs:line 12
+   at Models.DownTimeHelper.Is30MinBeforeDownTime() in E:\Axis Bank\28-08-2025 -Final\Axis\Models\DownTimeHelper.cs:line 64
+   at ClaimsLive.Controllers.LoginController.Login(Oracle_LoginModel Oracle_LoginModel) in E:\Axis Bank\28-08-2025 -Final\Axis\ClaimsLive\Controllers\LoginController.cs:line 413
+---------------------- 2026-04-07 18:09:50 ----------------------
+2026-04-07 18:09:50 - Exception in Login.Login:
+Message: String was not recognized as a valid DateTime.
+StackTrace:    at System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   at System.DateTime.Parse(String s)
+   at Models.DownTimeHelper.GetStart() in E:\Axis Bank\28-08-2025 -Final\Axis\Models\DownTimeHelper.cs:line 12
+   at Models.DownTimeHelper.Is30MinBeforeDownTime() in E:\Axis Bank\28-08-2025 -Final\Axis\Models\DownTimeHelper.cs:line 64
+   at ClaimsLive.Controllers.LoginController.Login(Oracle_LoginModel Oracle_LoginModel) in E:\Axis Bank\28-08-2025 -Final\Axis\ClaimsLive\Controllers\LoginController.cs:line 413
+---------------------- 2026-04-07 18:11:20 ----------------------
+2026-04-07 18:11:19 - Exception in Login.Login:
+Message: String was not recognized as a valid DateTime.
+StackTrace:    at System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   at System.DateTime.Parse(String s)
+   at Models.DownTimeHelper.GetStart() in E:\Axis Bank\28-08-2025 -Final\Axis\Models\DownTimeHelper.cs:line 12
+   at Models.DownTimeHelper.Is30MinBeforeDownTime() in E:\Axis Bank\28-08-2025 -Final\Axis\Models\DownTimeHelper.cs:line 64
+   at ClaimsLive.Controllers.LoginController.Login(Oracle_LoginModel Oracle_LoginModel) in E:\Axis Bank\28-08-2025 -Final\Axis\ClaimsLive\Controllers\LoginController.cs:line 413
+---------------------- 2026-04-07 18:11:25 ----------------------
+2026-04-07 18:11:25 - Exception in Login.Login:
+Message: String was not recognized as a valid DateTime.
+StackTrace:    at System.DateTimeParse.Parse(String s, DateTimeFormatInfo dtfi, DateTimeStyles styles)
+   at System.DateTime.Parse(String s)
+   at Models.DownTimeHelper.GetStart() in E:\Axis Bank\28-08-2025 -Final\Axis\Models\DownTimeHelper.cs:line 12
+   at Models.DownTimeHelper.Is30MinBeforeDownTime() in E:\Axis Bank\28-08-2025 -Final\Axis\Models\DownTimeHelper.cs:line 64
+   at ClaimsLive.Controllers.LoginController.Login(Oracle_LoginModel Oracle_LoginModel) in E:\Axis Bank\28-08-2025 -Final\Axis\ClaimsLive\Controllers\LoginController.cs:line 413

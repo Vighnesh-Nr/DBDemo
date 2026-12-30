@@ -1,0 +1,99 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8" />
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="~/assets/icon/images/Sarswat_favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="csp-nonce" content="@HttpContext.Current.Items["CSPNonce"]" />
+
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="~/assets/NEW CSS/img/favicon.png" />
+    <title>DB Update Portal - Error</title>
+    <link href="~/assets/NEW CSS/css/style.css" rel="stylesheet" />
+</head>
+
+<body class="error-page">
+
+    <div class="error-card">
+
+        <div class="portal-title">
+            DB Update Portal
+        </div>
+
+
+        <img src="~/assets/icon/images/server-error.png" class="error-image"
+             alt="Server Error" />
+        <h2>Something Went Wrong</h2>
+
+        @if (ViewBag.ErrorCode != null)
+        {
+            <p class="error-message">
+                @ViewBag.ErrorMessage
+            </p>
+
+            <div class="exception-box">
+
+                <span class="exception-title">
+                    Exception ID
+                </span>
+
+                <span class="exception-value">
+                    @ViewBag.ExceptionId
+                </span>
+
+            </div>
+        }
+        else
+        {
+            <p class="error-message">
+                We couldn't process your request at this time.
+                Please login again and try later.
+            </p>
+        }
+
+        <a href="@Url.Action("Logout","Login")"
+           class="login-btn">
+
+            Login Again
+
+        </a>
+
+        <div class="footer-text">
+            © @DateTime.Now.Year Clover Infotech Pvt. Ltd.
+        </div>
+
+    </div>
+
+</body>
+
+</html>
+<script>
+    var logoutUrl = '@Url.Action("Logout", "Login")';
+
+    $(document).ready(function () {
+
+        if (typeof logoutUrl !== "undefined" &&
+            window.history &&
+            window.history.pushState) {
+
+            // Add current page to history
+            window.history.pushState(null, null, window.location.href);
+
+            // Handle browser Back button
+            window.onpopstate = function () {
+                window.location.replace(logoutUrl);
+            };
+        }
+
+    });
+</script>

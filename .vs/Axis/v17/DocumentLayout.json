@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|d:\\axis_working\\axisapi27-08-2026\\axis\\claimslive\\assets\\js\\brahmastra.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\assets\\js\\brahmastra.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|d:\\axis_working\\axisapi27-08-2026\\axis\\claimslive\\views\\brahmastra\\brahmastra.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\views\\brahmastra\\brahmastra.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|d:\\axis_working\\axisapi27-08-2026\\axis\\claimslive\\controllers\\brahmastracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\controllers\\brahmastracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|d:\\axis_working\\axisapi27-08-2026\\axis\\claimslive\\controllers\\dbmanualconfigurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\controllers\\dbmanualconfigurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|d:\\axis_working\\axisapi27-08-2026\\axis\\claimslive\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DBManualConfigurationController.cs",
+              "DocumentMoniker": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\ClaimsLive\\Controllers\\DBManualConfigurationController.cs",
+              "RelativeDocumentMoniker": "ClaimsLive\\Controllers\\DBManualConfigurationController.cs",
+              "ToolTip": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\ClaimsLive\\Controllers\\DBManualConfigurationController.cs",
+              "RelativeToolTip": "ClaimsLive\\Controllers\\DBManualConfigurationController.cs",
+              "ViewState": "AgIAADcIAAAAAAAAAAAgwEcIAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T13:33:13.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\ClaimsLive\\Web.config",
+              "RelativeDocumentMoniker": "ClaimsLive\\Web.config",
+              "ToolTip": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\ClaimsLive\\Web.config",
+              "RelativeToolTip": "ClaimsLive\\Web.config",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-10-23T13:26:41.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Brahmastra.cshtml",
+              "DocumentMoniker": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\ClaimsLive\\Views\\Brahmastra\\Brahmastra.cshtml",
+              "RelativeDocumentMoniker": "ClaimsLive\\Views\\Brahmastra\\Brahmastra.cshtml",
+              "ToolTip": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\ClaimsLive\\Views\\Brahmastra\\Brahmastra.cshtml",
+              "RelativeToolTip": "ClaimsLive\\Views\\Brahmastra\\Brahmastra.cshtml",
+              "ViewState": "AgIAAE8BAAAAAAAAAAAowMgBAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-23T12:40:00.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BrahmastraController.cs",
+              "DocumentMoniker": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\ClaimsLive\\Controllers\\BrahmastraController.cs",
+              "RelativeDocumentMoniker": "ClaimsLive\\Controllers\\BrahmastraController.cs",
+              "ToolTip": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\ClaimsLive\\Controllers\\BrahmastraController.cs",
+              "RelativeToolTip": "ClaimsLive\\Controllers\\BrahmastraController.cs",
+              "ViewState": "AgIAANADAAAAAAAAAADwvyEEAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-23T12:39:47.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Brahmastra.js",
+              "DocumentMoniker": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\ClaimsLive\\assets\\JS\\Brahmastra.js",
+              "RelativeDocumentMoniker": "ClaimsLive\\assets\\JS\\Brahmastra.js",
+              "ToolTip": "D:\\AXIS_working\\AXISAPI27-08-2026\\Axis\\ClaimsLive\\assets\\JS\\Brahmastra.js",
+              "RelativeToolTip": "ClaimsLive\\assets\\JS\\Brahmastra.js",
+              "ViewState": "AgIAAM4DAAAAAAAAAADwv/ADAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-10-23T12:37:05.421Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

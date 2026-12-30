@@ -1,0 +1,320 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Saraswat Bank</title>
+
+    <meta name="csp-nonce" content="@HttpContext.Current.Items["CSPNonce"]" />
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="~/assets/icon/images/Sarswat_favicon.ico" />
+
+    <!-- Bootstrap CSS -->
+    <link href="~/assets/login/bootstrap-5.3.8-dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="~/assets/NEW CSS/css/style.css" />
+    <link rel="stylesheet" href="~/assets/NEW CSS/css/header.css" />
+    <link href="~/assets/dropdown/select2.min.css" rel="stylesheet" />
+    <link href="~/assets/DataTables/css/datatables.min.css" rel="stylesheet" />
+    <link href="~/assets/DataTables/Select-1.4.0/css/select.bootstrap.min.css" rel="stylesheet" />
+    <link href="~/assets/DataTables/DateTime-1.1.2/css/dataTables.dateTime.min.css" rel="stylesheet" />
+    <link href="~/assets/login/new packages/buttons.dataTables.min.css" rel="stylesheet" />
+    <link href="~/assets/css/Loader.css" rel="stylesheet" />
+
+    <!-- jQuery -->
+    <script src="~/assets/login/jquery-3.7.1/dist/jquery.min.js"></script>
+
+    <!-- Bootstrap JS (Only Bundle) -->
+    <script src="~/assets/login/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Select2 -->
+    <script src="~/assets/dropdown/select2.min.js"></script>
+
+    <!-- Validation -->
+    <script src="~/Scripts/jquery.validate.min.js"></script>
+    <script src="~/Scripts/jquery.validate.unobtrusive.min.js"></script>
+
+    <!-- DataTables -->
+    <script src="~/assets/DataTables/js/datatables.min.js"></script>
+    <script src="~/assets/DataTables/Buttons-2.2.3/js/dataTables.buttons.min.js"></script>
+
+    <!-- Export -->
+    <script src="~/assets/login/jszip3.10.1.min.js"></script>
+    <script src="~/assets/login/xlsx.full.min.js"></script>
+    <script src="~/assets/login/buttons.flash.min.js"></script>
+    <script src="~/assets/login/buttons.print.min.js"></script>
+    <script src="~/assets/login/new packages/buttons.html5.min.js"></script>
+
+    <!-- SweetAlert2 -->
+    <script src="~/Scripts/sweetalert2@11.js"></script>
+
+
+
+</head>
+<body class="hid_o page-body">
+
+    @if (Session["Name"] == null)
+    {
+        <input type="hidden" id="sessionExpired" value="true" />
+    }
+
+    @if (TempData["DownTimeWarning"] != null && (bool)TempData["DownTimeWarning"])
+    {
+        <input type="hidden" id="downTimeWarning" value="true" />
+    }
+
+    <div id="Loader" class="gooey loader-hidden">
+        <span class="dot"></span>
+        <div class="dots">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <header class="angled-header">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg navbar-light">
+
+                <a class="navbar-brand text-white d-flex align-items-center bg">
+                  
+                    <img src="~/assets/icon/images/Saraswat-Bank-logo.png" />
+
+
+                </a>
+              
+
+                <button class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarContent"
+                        aria-controls="navbarContent"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+
+                <div class="collapse navbar-collapse justify-content-end nav_bg" id="navbarContent">
+                    <div class="user-container">
+
+                        <!-- Welcome -->
+                        <div class="logout-section logout-flex-8">
+                            @if (Session["Name"] != null)
+                            {
+                                <div class="menu-link-flex">
+                                    🧑‍💼 Welcome  : @Session["Name"]
+
+                                </div>
+                            }
+                        </div>
+
+                        @{
+                            string databaseName = Session["DatabaseName"]?.ToString() ?? "Not Selected";
+                            string DatabaseLanguageName = Session["DatabaseLanguageName"]?.ToString() ?? "Not Selected";
+                            string userRole = Session["Role"]?.ToString() ?? "";
+                            string LoginType = Session["LoginType"]?.ToString() ?? "";
+                            string roleImage = Url.Content("~/assets/icon/images/icons8-avatar-67.png");
+                            bool isDownTime = ViewBag.IsDownTime != null && (bool)ViewBag.IsDownTime;
+                        }
+
+                        <!-- Role / Database / Administration -->
+                        <div class="logout-section logout-flex-8">
+
+                            @if (userRole == "User")
+                            {
+                                <div class="db-info">
+                                    <b>🗄️ Database :</b>
+                                    <span>@databaseName</span>
+                                </div>
+                                <div class="db-info">
+                                    <b>🌐 Database Language :</b>
+                                    <span>@DatabaseLanguageName</span>
+                                </div>
+
+
+                            }
+
+                            <div class="menu-link-flex">
+                                @*<img src="@roleImage" alt="User Role" class="small-icon" />*@
+
+                                @if (Session["Role"]?.ToString() == "Admin")
+                                {
+                                    <span>🛡️ <b>Role :</b> Administrator</span>
+                                }
+                                else
+                                {
+                                    <span>👤 <b>Role :</b> @(Session["Role"]?.ToString() ?? "Not Defined")</span>
+                                }
+                            </div>
+
+
+                            @if (userRole == "Admin")
+                            {
+
+
+
+
+                                <div class="dropdown">
+
+                                    <a href="#"
+                                       class="menu-link-flex dropdown-toggle admin-menu"
+                                       id="adminMenu"
+                                       data-bs-toggle="dropdown"
+                                       aria-expanded="false">
+
+
+
+                                        🗂️ Management
+
+                                    </a>
+
+                                    <ul class="dropdown-menu dropdown-menu-end admin-dropdown">
+
+                                        <li>
+                                            <a class="dropdown-item" href="@Url.Action("Administration","DBConfiguration")">
+                                                <span class="icon">🛡️</span> Administration Dashboard
+                                            </a>
+                                        </li>
+
+                                        <li><hr class="dropdown-divider"></li>
+
+                                        @*<li>
+                                    <a class="dropdown-item" href="@Url.Action("ChangePassword","Database")">
+                                        <span class="icon">🔑</span> Change Password
+                                    </a>
+                                </li>*@
+
+                                        <li>
+                                            <a class="dropdown-item" href="@Url.Action("Index","DataImport")">
+                                                <span class="icon">🗄️</span> Master Database
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item" href="@Url.Action("Index","Database")">
+                                                <span class="icon">🌐</span> Database Language
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item" href="@Url.Action("Index","Employee")">
+                                                <span class="icon">👥</span> Employee Master
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item" href="@Url.Action("BindQuery_History_Admin","DBConfiguration")">
+                                                <span class="icon">📜</span> History Dashboard
+                                            </a>
+                                        </li>
+
+                                        <li>
+                                            <a class="dropdown-item" href="@Url.Action("Index","Report")">
+                                                <span class="icon">📊</span> Reports
+                                            </a>
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            }
+
+                        </div>
+
+
+
+                        @*==========================================*@
+
+                        <div class="logout-section logout-flex-8">
+
+                            @if (userRole.Equals("User", StringComparison.OrdinalIgnoreCase))
+                            {
+                                if (!isDownTime)
+                                {
+                                    <a href="@Url.Action("Index", "Home")">
+                                        🎫 Query Raise
+                                    </a>
+                                }
+                                else
+                                {
+                                    <a href="#"
+                                       id="showDowntimeMsgBtn"
+                                       class="downtime-link">
+                                        🎫 Home
+                                    </a>
+                                }
+
+                                <a href="@Url.Action("Query_History", "DBConfiguration")">
+                                    📜 History Dashboard
+                                </a>
+                            }
+
+
+                            @* ================= LOGOUT ================= *@
+
+                            @if (LoginType.Equals("ADFS", StringComparison.OrdinalIgnoreCase))
+                            {
+                                @* ADFS Admin + ADFS User *@
+
+                                <a href="@Url.Action("AdLogout", "Login")">
+                                    🔒 Logout
+                                </a>
+                            }
+                            else
+                            {
+                                @* API Admin + API User *@
+
+                                <a href="@Url.Action("Logout", "Login")">
+                                    🔒 Logout
+                                </a>
+                            }
+
+
+
+
+                        </div>
+
+
+
+
+
+
+
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container-fluid">
+        <div>
+            <div id="post" class="alert alert-dismissible fade show custom-alert-box">
+                <div class="alertwrapper clearfix">
+                    <button type="button" class="close custom-close-btn" data-dismiss="alert">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                    <div class="alertcontent text custom-alert-content">
+                    </div>
+                </div>
+            </div>
+
+            @RenderBody()
+        </div>
+    </div>
+
+    <div class="footer container-fluid mt-5">
+        <div class="text-center footer-text">
+            Version 2.0
+            <br />                © @DateTime.Now.Year Clover Infotech Pvt. Ltd.
+        </div>
+    </div>
+    <input type="hidden" id="logoutUrl" value="@Url.Action("Logout","Login")" />
+  
+
+  
+</body>
+</html>
+
+<script src="~/assets/JS/Master.js"></script>

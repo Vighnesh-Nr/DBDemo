@@ -1,0 +1,140 @@
+﻿@{
+	ViewBag.Title = "Administration Dashboard";
+	Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+@using (Html.BeginForm("Administration", "DBConfiguration", FormMethod.Post))
+{
+	@Html.AntiForgeryToken()
+
+
+
+
+
+	<div class="justify-content-center">
+		<div id="Table_wrapper" class="Table_wrapper_list_admin">
+			<div class="modal-dialog-centered">
+				<div class="modal-content mb-5">
+					<div class="modal-body pt-3">
+						<div class="d-flex flex-column text-center">
+							<div class="row p-3" id="tow">
+								<div class="container-fluid pt-2">
+
+									<!-- Header -->
+									<div class="page-header text-center mb-4">
+										<h2>🛡️ Administration Dashboard</h2>
+										<p class="mb-0 text-muted">
+											Manage all administration modules from one secure portal.
+										</p>
+									</div>
+
+									<!-- Cards -->
+									<div class="row g-4">
+
+										<!-- Change Password -->
+									@*<div class="col-lg-4 col-md-6 mb-3">
+											<div class="card admin-card" data-url="@Url.Action("ChangePassword","Database")">
+												<div class="card-body text-center">
+													<div class="emoji">🔑</div>
+													<h5 class="card-title">Change Password</h5>
+													<p class="card-text">Change your account password securely.</p>
+													<button type="button" class="btn btn-axis">Open Module</button>
+												</div>
+											</div>
+										</div>*@
+
+										<!-- Master Database -->
+									<div class="col-lg-4 col-md-6 mb-3">
+											<div class="card admin-card" data-url="@Url.Action("Index","DataImport")">
+												<div class="card-body text-center">
+													<div class="emoji">🗄️</div>
+													<h5 class="card-title">Master Database</h5>
+													<p class="card-text">Manage master database configuration.</p>
+													<button type="button" class="btn btn-axis">Open Module</button>
+												</div>
+											</div>
+										</div>
+
+										<!-- Database Language -->
+									<div class="col-lg-4 col-md-6 mb-3">
+											<div class="card admin-card" data-url="@Url.Action("Index","Database")">
+												<div class="card-body text-center">
+													<div class="emoji">🌐</div>
+													<h5 class="card-title">Database Language</h5>
+													<p class="card-text">Configure supported database languages.</p>
+													<button type="button" class="btn btn-axis">Open Module</button>
+												</div>
+											</div>
+										</div>
+
+										<!-- Employee Master -->
+									<div class="col-lg-4 col-md-6 mb-3">
+											<div class="card admin-card" data-url="@Url.Action("Index","Employee")">
+												<div class="card-body text-center">
+													<div class="emoji">👥</div>
+													<h5 class="card-title">Employee Master</h5>
+													<p class="card-text">Manage employee information and status.</p>
+													<button type="button" class="btn btn-axis">Open Module</button>
+												</div>
+											</div>
+										</div>
+
+										<!-- History Dashboard -->
+									<div class="col-lg-4 col-md-6 mb-3">
+											<div class="card admin-card" data-url="@Url.Action("BindQuery_History_Admin","DBConfiguration")">
+												<div class="card-body text-center">
+													<div class="emoji">📜</div>
+													<h5 class="card-title">History Dashboard</h5>
+													<p class="card-text">View query execution history.</p>
+													<button type="button" class="btn btn-axis">Open Module</button>
+												</div>
+											</div>
+										</div>
+
+										<!-- Reports -->
+									<div class="col-lg-4 col-md-6 mb-3">
+											<div class="card admin-card" data-url="@Url.Action("Index","Report")">
+												<div class="card-body text-center">
+													<div class="emoji">📊</div>
+													<h5 class="card-title">Reports</h5>
+													<p class="card-text">View reports and dashboard analytics.</p>
+													<button type="button" class="btn btn-axis">Open Module</button>
+												</div>
+											</div>
+										</div>
+
+									</div>
+
+								</div>
+
+								<script src="~/assets/JS/Administration.js"></script>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   
+}
+
+<script src="~/assets/JS/Administration.js"></script>

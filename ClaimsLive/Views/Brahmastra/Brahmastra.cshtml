@@ -1,0 +1,457 @@
+﻿@{
+    ViewBag.Title = "Brahmastra - Query Execution";
+    Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+@using (Html.BeginForm("Execute", "Brahmastra",
+    FormMethod.Post,
+    new
+    {
+        id = "brahmastraForm",
+        data_start_url = Url.Action("StartBrahmastra", "Brahmastra")
+    }))
+{
+    @Html.AntiForgeryToken()
+
+    <div id="Table_wrapper" class="Table_wrapper_list">
+        <div class="card border-0 shadow-sm">
+
+            <div class="card-header bg-light py-3">
+                <h5 class="mb-0 fw-bold">
+                    Brahmastra - Query Execution
+                </h5>
+            </div>
+
+            <div class="card-body">
+
+                <!-- BACKUP CONFIGURATION -->
+
+                <div class="card mb-4">
+                    <div class="card-body">
+
+                        <h6 class="fw-bold">Backup Configuration</h6>
+
+                        <div class="row g-3">
+
+                            <div class="col-md-6">
+                                <label for="BackupDate" class="form-label">
+                                    Backup Date
+                                </label>
+
+                                <input type="date"
+                                       id="BackupDate"
+                                       name="BackupDate"
+                                       class="form-control"
+                                       value="@DateTime.Now.ToString("yyyy-MM-dd")"
+                                       required />
+
+                                <span id="backupDateError"
+                                      class="text-danger small d-block mt-1 d-none"
+                                      role="alert">Please select a valid Backup Date.</span>
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="CsBackupTable" class="form-label">
+                                    CS Backup Table
+                                </label>
+
+                                <input type="text"
+                                       id="CsBackupTable"
+                                       name="CsBackupTable"
+                                       class="form-control"
+                                       value="CS_BACKUP"
+                                       maxlength="30"
+                                       pattern="[A-Za-z][A-Za-z0-9_$#]{0,29}"
+                                       title="Enter a valid Oracle table name without the schema prefix."
+                                       required />
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="GsBackupTable" class="form-label">
+                                    GS Backup Table
+                                </label>
+
+                                <input type="text"
+                                       id="GsBackupTable"
+                                       name="GsBackupTable"
+                                       class="form-control"
+                                       value="GS_BACKUP"
+                                       maxlength="30"
+                                       pattern="[A-Za-z][A-Za-z0-9_$#]{0,29}"
+                                       title="Enter a valid Oracle table name without the schema prefix."
+                                       required />
+                            </div>
+
+                            <div class="col-md-6">
+                                <label for="DaBackupTable" class="form-label">
+                                    DA Backup Table
+                                </label>
+
+                                <input type="text"
+                                       id="DaBackupTable"
+                                       name="DaBackupTable"
+                                       class="form-control"
+                                       value="DA_BACKUP"
+                                       maxlength="30"
+                                       pattern="[A-Za-z][A-Za-z0-9_$#]{0,29}"
+                                       title="Enter a valid Oracle table name without the schema prefix."
+                                       required />
+                            </div>
+
+                        </div>
+
+                        <small class="text-muted d-block mt-2">
+                            Enter table names without the schema prefix.
+                            Unique backup table names will be generated when
+                            you click Start.
+                        </small>
+
+                        <div class="d-flex gap-2 mt-3">
+
+                            <button type="button"
+                                    id="btnStart"
+                                    class="btn btn-success">
+                                Start
+                            </button>
+
+                            <button type="button"
+                                    id="btnStop"
+                                    class="btn btn-danger"
+                                    disabled>
+                                Stop
+                            </button>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- GLOBAL STATUS -->
+
+                <div id="globalExecutionStatus"
+                     class="alert alert-info d-none"
+                     role="status">
+                </div>
+
+                <!-- RESTART -->
+
+                <button type="button"
+                        id="btnRestart"
+                        class="btn btn-warning d-none mb-3"
+                        disabled>
+                    <i class="fa fa-refresh" aria-hidden="true"></i>
+                    Restart
+                </button>
+
+                <!-- GLOBAL ERROR -->
+
+                <div id="globalError"
+                     class="alert alert-danger d-none"
+                     role="alert">
+                </div>
+
+                <!-- INSTRUCTIONS -->
+
+                <div class="alert alert-info">
+                    <strong>Instructions:</strong>
+
+                    Configure the backup details and click Start.
+                    The SQL query for each step will be generated by the
+                    backend. Only the current step is displayed.
+
+                    After successful execution, Next Step becomes available.
+                    If a step fails, follow the Restart or Retry controls
+                    provided by the workflow.
+                </div>
+
+                <!-- EXECUTION STEPS -->
+
+                <div id="executionSteps" class="d-none">
+
+                    @{
+                        var stepNames = new[]
+                        {
+                            "Disable Trigger",
+                            "Backup CS",
+                            "Validate CS Backup Count",
+                            "Backup GS",
+                            "Validate GS Backup Count",
+                            "Backup DA",
+                            "Validate DA Backup Count",
+                            "Update CS",
+                            "Update GS",
+                            "Delete Temporary DA Data",
+                            "Insert TM Records",
+                            "Insert Records into DA"
+                        };
+                    }
+
+                    @for (int i = 0; i < stepNames.Length; i++)
+                    {
+                        var step = i + 1;
+
+                        <div class="card mb-3 execution-step d-none"
+                             id="stepCard@(step)"
+                             data-step="@step">
+
+                            <!-- STEP HEADER -->
+
+                            <div class="card-header bg-light d-flex
+                                        justify-content-between align-items-center">
+
+                                <strong>
+                                    Step @step: @stepNames[i]
+                                </strong>
+
+                                <span id="status@(step)"
+                                      class="badge bg-secondary">
+                                    Pending
+                                </span>
+
+                            </div>
+
+                            <!-- STEP BODY -->
+
+                            <div class="card-body">
+
+                                <label for="txtareaQuery@(step)"
+                                       class="form-label">
+                                    SQL Query
+                                </label>
+
+                                <textarea id="txtareaQuery@(step)"
+                                          name="Query@(step)"
+                                          class="form-control font-monospace mb-3"
+                                          rows="@(step == 11 ? 5 : 3)"
+                                          spellcheck="false"
+                                          placeholder="Click Start to load the backend-generated query."
+                                          readonly></textarea>
+
+                                <!-- COUNT VALIDATION -->
+
+                                @if (step == 3 || step == 5 || step == 7)
+                                {
+                                    <div id="countBox@(step)"
+                                         class="border rounded p-3 mb-3 d-none">
+
+                                        <div class="row g-3">
+
+                                            <div class="col-md-6">
+                                                <div class="text-muted">
+                                                    Original @(
+                                                        step == 3 ? "CS" :
+                                                        step == 5 ? "GS" : "DA"
+                                                    ) Count
+                                                </div>
+
+                                                <h4 id="originalCount@(step)"
+                                                    class="mb-0">
+                                                    --
+                                                </h4>
+                                            </div>
+
+                                            <div class="col-md-6">
+                                                <div class="text-muted">
+                                                    Backup @(
+                                                        step == 3 ? "CS" :
+                                                        step == 5 ? "GS" : "DA"
+                                                    ) Count
+                                                </div>
+
+                                                <h4 id="backupCount@(step)"
+                                                    class="mb-0">
+                                                    --
+                                                </h4>
+                                            </div>
+
+                                        </div>
+
+                                        <div id="countDifference@(step)"
+                                             class="fw-bold mt-2">
+                                        </div>
+
+                                    </div>
+                                }
+
+                                <!-- AFFECTED ROWS -->
+
+                                <div id="affectedBox@(step)"
+                                     class="alert alert-info d-none">
+
+                                    <strong>Affected Rows:</strong>
+
+                                    <span id="affectedRows@(step)">0</span>
+
+                                </div>
+
+                                <!-- EXECUTION RESULT -->
+
+                                <div id="resultBox@(step)"
+                                     class="alert alert-secondary py-2"
+                                     role="status">
+
+                                    <strong>Result:</strong>
+
+                                    <div id="result@(step)">
+                                        Waiting for execution.
+                                    </div>
+
+                                </div>
+
+                                <!-- ERROR DETAILS -->
+
+                                <div id="errorBox@(step)"
+                                     class="alert alert-danger d-none"
+                                     role="alert">
+
+                                    <strong>Error Details:</strong>
+
+                                    <pre id="error@(step)"
+                                         class="mb-0 text-wrap"></pre>
+
+                                </div>
+
+                                <!-- QUERY RESULT TABLE -->
+
+                                <div id="rowsBox@(step)"
+                                     class="table-responsive d-none mb-3">
+
+                                    <table class="table table-bordered table-sm">
+
+                                        <thead id="tableHead@(step)"></thead>
+
+                                        <tbody id="tableBody@(step)"></tbody>
+
+                                    </table>
+
+                                </div>
+
+                                <!-- STEP BUTTONS -->
+
+                                <div class="d-flex flex-wrap gap-2 justify-content-end">
+
+                                    <button type="button"
+                                            class="btn btn-primary btnExecute"
+                                            data-step="@step">
+                                        Execute Step @step
+                                    </button>
+
+                                    <button type="button"
+                                            id="btnRetry@(step)"
+                                            class="btn btn-warning d-none">
+                                        Retry
+                                    </button>
+
+                                    <button type="button"
+                                            id="nextStep@(step)"
+                                            class="btn btn-success d-none">
+                                        Next Step
+                                    </button>
+
+                                </div>
+
+                            </div>
+                        </div>
+                    }
+
+                </div>
+
+                <!-- FINAL SUMMARY -->
+
+                <div id="finalSummary" class="card d-none">
+
+                    <div class="card-header bg-light">
+                        <strong>Final Execution Summary</strong>
+                    </div>
+
+                    <div class="card-body">
+
+                        <p id="finalSummaryMessage"></p>
+
+                        <div class="table-responsive">
+
+                            <table class="table table-bordered">
+
+                                <thead>
+                                    <tr>
+                                        <th>Step</th>
+                                        <th>Operation</th>
+                                        <th>Status</th>
+                                        <th>Result</th>
+                                    </tr>
+                                </thead>
+
+                                <tbody id="finalSummaryBody"></tbody>
+
+                            </table>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- COMMIT / ROLLBACK CONFIRMATION MODAL -->
+
+    <div id="confirmationModal"
+         class="modal fade"
+         tabindex="-1"
+         role="dialog"
+         aria-labelledby="confirmationModalLabel"
+         aria-hidden="true"
+         data-backdrop="static"
+         data-keyboard="false">
+
+        <div class="modal-dialog modal-dialog-centered"
+             role="document">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title"
+                        id="confirmationModalLabel">
+                        Execution Confirmation
+                    </h5>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <p id="transactionPrompt">
+                        Queries executed successfully.
+                        Confirm to commit or rollback the changes.
+                    </p>
+
+                    <div id="affectedRowsList"></div>
+
+                    <div id="transactionError"
+                         class="alert alert-danger d-none mt-3">
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button type="button"
+                            id="confirmTransaction"
+                            class="btn btn-success">
+                        Commit
+                    </button>
+
+                    <button type="button"
+                            id="rollbackTransaction"
+                            class="btn btn-danger">
+                        Rollback
+                    </button>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+}
+
+<script src="~/assets/JS/Brahmastra.js"></script>

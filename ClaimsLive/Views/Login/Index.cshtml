@@ -1,0 +1,118 @@
+﻿@model Models.Oracle_LoginModel
+@{
+    Layout = null;
+}
+
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Saraswat Bank</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link href="~/assets/NEW CSS/css/style.css" rel="stylesheet" />
+    @*<link rel="shortcut icon" href="~/assets/NEW CSS/img/favicon.png">*@
+
+    @*<link rel="shortcut icon" href="~/assets/images/Clover_logo.jpg" />*@
+    <link rel="shortcut icon" href="~/assets/icon/images/Sarswat_favicon.ico"/>
+
+</head>
+<body>
+
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <input type="hidden" id="errorMessage" value="@TempData["ErrorMessage"]" />
+    }
+
+    <div class="content login-page">
+        <div class="container main_mt">
+            <div class="container-fluid px-1 px-md-5 px-lg-1 mx-auto">
+
+                <div class="card card0 border-0">
+                    <div class="row justify-content-center d-flex">
+
+                        <div class="col-lg-7 mt-4">
+                            <div class="card2 card border-0">
+
+                                <div class="text-center mb-4">
+                                    <a href="#">
+                                        @*// <img src="~/assets/NEW CSS/img/Axis_Bank_logo.png" class="img-fluid logo-img">*@
+                                        @*<img src="~/assets/NEW CSS/img/Clover_logo_crop.png" class="img-fluid logo-img">*@
+                                        <img src="~/assets/icon/images/Sarswat_logo.png" class="img-fluid logo-img"/>
+                                    </a>
+                                </div>
+
+                                @using (Html.BeginForm("Login", "Login", FormMethod.Post, new { id = "LoginForm", role = "form" }))
+                                {
+                                    @Html.AntiForgeryToken()
+
+                                    <div class="form-group">
+                                        <label class="mb-1">
+                                            <h6 class="mb-0 text-sm">User Name</h6>
+                                        </label>
+
+                                        <div class="input-group">
+                                            <span class="input-group-text user-bg">
+                                                <img src="~/assets/icon/images/user.png" />
+                                            </span>
+
+                                            @Html.TextBoxFor(model => model.UserName, new
+                                            {
+                                                @class = "form-control",
+                                                @placeholder = "username",
+                                                @maxlength = 50,
+                                                id = "UserName"
+                                            })
+                                        </div>
+                                    </div>
+
+                                    <div class="form-group">
+                                        <label class="mb-1">
+                                            <h6 class="mb-0 text-sm">Password</h6>
+                                        </label>
+
+                                        <div class="input-group position-relative">
+                                            <span class="input-group-text user-bg">
+                                                <img src="~/assets/icon/images/Password.png" />
+                                            </span>
+
+                                            @Html.PasswordFor(model => model.Password, new
+                                            {
+                                                @class = "form-control pr-5",
+                                                @placeholder = "Password",
+                                                @maxlength = 15,
+                                                id = "password"
+                                            })
+
+                                            <span id="toggleIcon" class="toggle-icon">
+                                                <img src="~/assets/icon/images/view.png" id="toggleImage" class="toggle-img" />
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="row justify-content-center mb-3 px-3">
+                                        <button type="submit" class="btn btn-primary pl-5 pr-5 fancy-btn">
+                                            Login
+                                        </button>
+                                    </div>
+                                }
+
+                            </div>
+                        </div>
+
+                        <div class="col-lg-5 text-center dis_n">
+                            <img src="~/assets/NEW CSS/img/login_lap.jpg" class="img-fluid login-side-img">
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="~/assets/login/jquery-3.7.1/dist/jquery.min.js"></script>
+    <script src="~/assets/login/bootstrap.min.js"></script>
+    <script src="~/assets/JS/Login.js"></script>
+
+</body>
+</html>

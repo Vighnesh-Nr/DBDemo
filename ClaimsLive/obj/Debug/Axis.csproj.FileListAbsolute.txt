@@ -1,0 +1,740 @@
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\x86\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\x64\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\arm\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\arm64\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\riscv64\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\loongarch64\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\musl-x64\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\musl-arm\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\musl-arm64\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\musl-riscv64\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\musl-loongarch64\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\bionic-x64\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\bionic-arm64\libSkiaSharp.so
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\libSkiaSharp.dylib
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\x86\libSkiaSharp.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\x64\libSkiaSharp.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\arm64\libSkiaSharp.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.DiaSymReader.Native.x86.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.DiaSymReader.Native.amd64.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\csc.exe
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\System.Collections.Immutable.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\System.Reflection.Metadata.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\vbc.exe
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\VBCSCompiler.exe
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\roslyn\VBCSCompiler.exe.config
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ClaimsLive.dll.config
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ClaimsLive.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ClaimsLive.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\BouncyCastle.Crypto.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\BouncyCastle.Cryptography.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Concrete.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\DnsClient.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\EntityFramework.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\EntityFramework.SqlServer.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Enums.NET.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\EPPlus.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\EPPlus.Interfaces.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\EPPlus.System.Drawing.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ExtendedNumerics.BigDecimal.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Google.Protobuf.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\gudusoft.gsqlparser.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ICSharpCode.SharpZipLib.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Interfaces.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\K4os.Compression.LZ4.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\K4os.Compression.LZ4.Streams.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\K4os.Hash.xxHash.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\MathNet.Numerics.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Antiforgery.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authentication.Core.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authorization.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authorization.Policy.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Cors.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.DataProtection.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Html.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Extensions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Features.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.JsonPatch.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Localization.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Core.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Cors.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Localization.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Razor.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.RazorPages.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.Language.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.Runtime.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Routing.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Routing.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.WebUtilities.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Bcl.HashCode.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Bcl.Memory.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Bcl.TimeProvider.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.CSharp.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.Razor.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.DotNet.PlatformAbstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Caching.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Caching.Memory.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.DependencyInjection.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.DependencyModel.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.FileProviders.Composite.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.FileSystemGlobbing.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Localization.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Localization.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Logging.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.ObjectPool.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Options.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Primitives.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.WebEncoders.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Abstractions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\microsoft.identitymodel.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Logging.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.WsFederation.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Tokens.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Tokens.Saml.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Xml.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IO.RecyclableMemoryStream.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Net.Http.Headers.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.Host.SystemWeb.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.Security.Cookies.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.Security.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.Security.OAuth.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.Security.WsFederation.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Web.Infrastructure.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Win32.Registry.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Models.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\MongoDB.Bson.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\MongoDB.Driver.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\MySql.Data.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Newtonsoft.Json.Bson.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Newtonsoft.Json.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Npgsql.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.Core.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.OOXML.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.OpenXml4Net.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.OpenXmlFormats.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Oracle.ManagedDataAccess.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Owin.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\SharpCompress.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\SixLabors.Fonts.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\SkiaSharp.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Snappier.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Sustainsys.Saml2.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Sustainsys.Saml2.Mvc.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Sustainsys.Saml2.Owin.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Buffers.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Collections.Immutable.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.ComponentModel.Annotations.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Configuration.ConfigurationManager.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Diagnostics.DiagnosticSource.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Formats.Asn1.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.IdentityModel.Tokens.Jwt.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.IO.Pipelines.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Memory.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Net.Http.Formatting.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Numerics.Vectors.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Reflection.Metadata.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Runtime.CompilerServices.Unsafe.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Security.AccessControl.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Security.Cryptography.Pkcs.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Security.Cryptography.Xml.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Security.Permissions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Security.Principal.Windows.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.ServiceModel.Duplex.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.ServiceModel.Primitives.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.ServiceModel.Security.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Text.Encoding.CodePages.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Text.Encodings.Web.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Text.Json.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Threading.Channels.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Threading.Tasks.Extensions.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.ValueTuple.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Cors.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Helpers.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Http.Cors.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Http.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Http.Owin.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Http.WebHost.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Mvc.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Razor.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.WebPages.Deployment.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.WebPages.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.WebPages.Razor.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ZstdSharp.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ZString.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Concrete.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Concrete.dll.config
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Interfaces.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Interfaces.dll.config
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Models.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Models.dll.config
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\BouncyCastle.Crypto.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\BouncyCastle.Cryptography.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\DnsClient.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\EntityFramework.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\EntityFramework.SqlServer.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Enums.NET.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Enums.NET.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\EPPlus.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ExtendedNumerics.BigDecimal.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Google.Protobuf.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Google.Protobuf.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\gudusoft.gsqlparser.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ICSharpCode.SharpZipLib.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ICSharpCode.SharpZipLib.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\K4os.Compression.LZ4.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\K4os.Compression.LZ4.Streams.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\K4os.Hash.xxHash.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\MathNet.Numerics.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Antiforgery.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authentication.Core.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authorization.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authorization.Policy.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Cors.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.DataProtection.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.DataProtection.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Diagnostics.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Html.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Extensions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Features.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.JsonPatch.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Localization.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.ApiExplorer.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Core.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Cors.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.DataAnnotations.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Formatters.Json.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Localization.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Razor.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Razor.Extensions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.RazorPages.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.TagHelpers.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.ViewFeatures.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.Language.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.Runtime.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Routing.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Routing.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.AspNetCore.WebUtilities.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Bcl.AsyncInterfaces.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Bcl.HashCode.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Bcl.Memory.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Bcl.TimeProvider.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.CSharp.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.CSharp.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.Razor.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Caching.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Caching.Memory.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.DependencyInjection.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.FileProviders.Composite.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.FileSystemGlobbing.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Localization.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Localization.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Logging.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.ObjectPool.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Options.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.Primitives.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Extensions.WebEncoders.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Abstractions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Logging.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.WsFederation.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.WsFederation.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Tokens.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Tokens.Saml.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Tokens.Saml.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Xml.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Xml.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.IO.RecyclableMemoryStream.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Net.Http.Headers.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.Host.SystemWeb.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.Security.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.Security.Cookies.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.Security.OAuth.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Owin.Security.WsFederation.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Microsoft.Win32.Registry.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\MongoDB.Bson.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\MongoDB.Driver.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\MySql.Data.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Newtonsoft.Json.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Newtonsoft.Json.Bson.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Newtonsoft.Json.Bson.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Npgsql.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.Core.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.Core.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.OOXML.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.OOXML.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.OpenXml4Net.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.OpenXml4Net.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.OpenXmlFormats.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\NPOI.OpenXmlFormats.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\SixLabors.Fonts.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\SkiaSharp.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Snappier.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Sustainsys.Saml2.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Sustainsys.Saml2.Mvc.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\Sustainsys.Saml2.Owin.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Buffers.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Collections.Immutable.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Configuration.ConfigurationManager.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Diagnostics.DiagnosticSource.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Formats.Asn1.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.IdentityModel.Tokens.Jwt.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.IO.Pipelines.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Memory.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Net.Http.Formatting.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Numerics.Vectors.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Reflection.Metadata.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Runtime.CompilerServices.Unsafe.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Security.AccessControl.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Security.Cryptography.Pkcs.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Security.Cryptography.Xml.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Security.Permissions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Security.Principal.Windows.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.ServiceModel.Duplex.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.ServiceModel.Primitives.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.ServiceModel.Security.pdb
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Text.Encoding.CodePages.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Text.Encodings.Web.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Text.Json.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Threading.Channels.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Threading.Tasks.Extensions.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.ValueTuple.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Helpers.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Http.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Http.Cors.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Http.Owin.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Http.WebHost.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Mvc.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.Razor.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.WebPages.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.WebPages.Deployment.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\System.Web.WebPages.Razor.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\bin\ZString.xml
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\obj\Debug\Axis.csproj.AssemblyReference.cache
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\obj\Debug\Axis.csproj.CoreCompileInputs.cache
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\obj\Debug\Axis.csproj.Up2Date
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\obj\Debug\ClaimsLive.dll
+F:\Vighnesh Narvekar\clover demo db update\Axis\ClaimsLive\obj\Debug\ClaimsLive.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\x86\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\x64\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\arm\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\arm64\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\riscv64\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\loongarch64\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\musl-x64\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\musl-arm\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\musl-arm64\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\musl-riscv64\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\musl-loongarch64\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\bionic-x64\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\bionic-arm64\libSkiaSharp.so
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\libSkiaSharp.dylib
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\x86\libSkiaSharp.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\x64\libSkiaSharp.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\arm64\libSkiaSharp.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.DiaSymReader.Native.x86.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.DiaSymReader.Native.amd64.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\csc.exe
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\System.Collections.Immutable.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\System.Reflection.Metadata.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\vbc.exe
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\VBCSCompiler.exe
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\roslyn\VBCSCompiler.exe.config
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ClaimsLive.dll.config
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ClaimsLive.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ClaimsLive.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\BouncyCastle.Crypto.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\BouncyCastle.Cryptography.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Concrete.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\DnsClient.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\EntityFramework.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\EntityFramework.SqlServer.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Enums.NET.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\EPPlus.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\EPPlus.Interfaces.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\EPPlus.System.Drawing.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ExtendedNumerics.BigDecimal.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Google.Protobuf.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\gudusoft.gsqlparser.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ICSharpCode.SharpZipLib.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Interfaces.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\K4os.Compression.LZ4.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\K4os.Compression.LZ4.Streams.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\K4os.Hash.xxHash.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\MathNet.Numerics.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Antiforgery.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authentication.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authentication.Core.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authorization.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authorization.Policy.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Cors.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Cryptography.Internal.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.DataProtection.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.DataProtection.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Diagnostics.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Hosting.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Html.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Extensions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Features.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.JsonPatch.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Localization.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.ApiExplorer.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Core.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Cors.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.DataAnnotations.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Formatters.Json.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Localization.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Razor.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Razor.Extensions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.RazorPages.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.TagHelpers.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.ViewFeatures.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.Language.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.Runtime.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Routing.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Routing.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.WebUtilities.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Bcl.AsyncInterfaces.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Bcl.HashCode.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Bcl.Memory.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Bcl.TimeProvider.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.CSharp.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.Razor.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.DotNet.PlatformAbstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Caching.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Caching.Memory.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Configuration.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.DependencyInjection.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.DependencyModel.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.FileProviders.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.FileProviders.Composite.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.FileSystemGlobbing.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Hosting.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Localization.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Localization.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Logging.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.ObjectPool.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Options.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Primitives.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.WebEncoders.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Abstractions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\microsoft.identitymodel.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Logging.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.WsFederation.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Tokens.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Tokens.Saml.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Xml.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IO.RecyclableMemoryStream.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Net.Http.Headers.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.Host.SystemWeb.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.Security.Cookies.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.Security.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.Security.OAuth.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.Security.WsFederation.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Web.Infrastructure.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Win32.Registry.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Models.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\MongoDB.Bson.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\MongoDB.Driver.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\MySql.Data.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Newtonsoft.Json.Bson.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Newtonsoft.Json.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Npgsql.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.Core.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.OOXML.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.OpenXml4Net.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.OpenXmlFormats.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Oracle.ManagedDataAccess.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Owin.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\SharpCompress.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\SixLabors.Fonts.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\SkiaSharp.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Snappier.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Sustainsys.Saml2.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Sustainsys.Saml2.Mvc.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Sustainsys.Saml2.Owin.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Buffers.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Collections.Immutable.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.ComponentModel.Annotations.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Configuration.ConfigurationManager.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Diagnostics.DiagnosticSource.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Formats.Asn1.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.IdentityModel.Tokens.Jwt.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.IO.Pipelines.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Memory.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Net.Http.Formatting.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Numerics.Vectors.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Reflection.Metadata.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Runtime.CompilerServices.Unsafe.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Security.AccessControl.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Security.Cryptography.Pkcs.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Security.Cryptography.Xml.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Security.Permissions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Security.Principal.Windows.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.ServiceModel.Duplex.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.ServiceModel.Primitives.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.ServiceModel.Security.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Text.Encoding.CodePages.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Text.Encodings.Web.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Text.Json.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Threading.Channels.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Threading.Tasks.Extensions.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.ValueTuple.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Cors.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Helpers.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Http.Cors.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Http.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Http.Owin.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Http.WebHost.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Mvc.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Razor.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.WebPages.Deployment.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.WebPages.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.WebPages.Razor.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ZstdSharp.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ZString.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Concrete.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Concrete.dll.config
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Interfaces.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Interfaces.dll.config
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Models.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Models.dll.config
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\BouncyCastle.Crypto.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\BouncyCastle.Cryptography.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\DnsClient.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\EntityFramework.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\EntityFramework.SqlServer.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Enums.NET.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Enums.NET.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\EPPlus.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ExtendedNumerics.BigDecimal.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Google.Protobuf.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Google.Protobuf.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\gudusoft.gsqlparser.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ICSharpCode.SharpZipLib.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ICSharpCode.SharpZipLib.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\K4os.Compression.LZ4.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\K4os.Compression.LZ4.Streams.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\K4os.Hash.xxHash.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\MathNet.Numerics.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Antiforgery.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authentication.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authentication.Core.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authorization.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Authorization.Policy.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Cors.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Cryptography.Internal.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.DataProtection.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.DataProtection.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Diagnostics.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Hosting.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Hosting.Server.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Html.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Extensions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Http.Features.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.JsonPatch.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Localization.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.ApiExplorer.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Core.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Cors.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.DataAnnotations.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Formatters.Json.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Localization.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Razor.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.Razor.Extensions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.RazorPages.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.TagHelpers.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Mvc.ViewFeatures.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.Language.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Razor.Runtime.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.ResponseCaching.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Routing.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.Routing.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.AspNetCore.WebUtilities.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Bcl.AsyncInterfaces.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Bcl.HashCode.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Bcl.Memory.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Bcl.TimeProvider.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.CSharp.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.CSharp.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.CodeAnalysis.Razor.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Caching.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Caching.Memory.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Configuration.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.DependencyInjection.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.DependencyInjection.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.FileProviders.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.FileProviders.Composite.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.FileSystemGlobbing.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Hosting.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Localization.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Localization.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Logging.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.ObjectPool.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Options.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.Primitives.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Extensions.WebEncoders.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Abstractions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.JsonWebTokens.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Logging.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.WsFederation.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Protocols.WsFederation.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Tokens.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Tokens.Saml.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Tokens.Saml.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Xml.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IdentityModel.Xml.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.IO.RecyclableMemoryStream.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Net.Http.Headers.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.Host.SystemWeb.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.Security.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.Security.Cookies.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.Security.OAuth.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Owin.Security.WsFederation.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Microsoft.Win32.Registry.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\MongoDB.Bson.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\MongoDB.Driver.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\MySql.Data.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Newtonsoft.Json.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Newtonsoft.Json.Bson.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Newtonsoft.Json.Bson.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Npgsql.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.Core.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.Core.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.OOXML.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.OOXML.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.OpenXml4Net.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.OpenXml4Net.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.OpenXmlFormats.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\NPOI.OpenXmlFormats.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\SixLabors.Fonts.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\SkiaSharp.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Snappier.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Sustainsys.Saml2.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Sustainsys.Saml2.Mvc.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\Sustainsys.Saml2.Owin.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Buffers.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Collections.Immutable.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Configuration.ConfigurationManager.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Diagnostics.DiagnosticSource.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Formats.Asn1.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.IdentityModel.Tokens.Jwt.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.IO.Pipelines.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Memory.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Net.Http.Formatting.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Numerics.Vectors.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Reflection.Metadata.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Runtime.CompilerServices.Unsafe.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Security.AccessControl.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Security.Cryptography.Pkcs.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Security.Cryptography.Xml.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Security.Permissions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Security.Principal.Windows.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.ServiceModel.Duplex.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.ServiceModel.Primitives.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.ServiceModel.Security.pdb
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Text.Encoding.CodePages.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Text.Encodings.Web.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Text.Json.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Threading.Channels.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Threading.Tasks.Extensions.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.ValueTuple.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Helpers.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Http.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Http.Cors.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Http.Owin.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Http.WebHost.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Mvc.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.Razor.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.WebPages.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.WebPages.Deployment.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\System.Web.WebPages.Razor.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\bin\ZString.xml
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\obj\Debug\Axis.csproj.AssemblyReference.cache
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\obj\Debug\Axis.csproj.CoreCompileInputs.cache
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\obj\Debug\Axis.csproj.Up2Date
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\obj\Debug\ClaimsLive.dll
+F:\Vighnesh Narvekar\Sarswat Bank\Axis\ClaimsLive\obj\Debug\ClaimsLive.pdb

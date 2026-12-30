@@ -1,0 +1,217 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\claimslive\\assets\\new css\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\assets\\new css\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|f:\\vighnesh narvekar\\sarswat bank\\axis\\claimslive\\controllers\\dbconfigurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\controllers\\dbconfigurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59DA55C4-13AD-4766-B249-7E9FB030108E}|Concrete\\Concrete.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\concrete\\dbconfigurationconcrete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59DA55C4-13AD-4766-B249-7E9FB030108E}|Concrete\\Concrete.csproj|solutionrelative:concrete\\dbconfigurationconcrete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\claimslive\\controllers\\dbmanualconfigurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\controllers\\dbmanualconfigurationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\claimslive\\assets\\js\\query_history.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\assets\\js\\query_history.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\claimslive\\assets\\new css\\css\\header.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\assets\\new css\\css\\header.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\claimslive\\views\\dbmanualconfiguration\\indexoraclemanual.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\views\\dbmanualconfiguration\\indexoraclemanual.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\claimslive\\assets\\js\\listoracle.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\assets\\js\\listoracle.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\claimslive\\assets\\js\\indexoracle_manager.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\assets\\js\\indexoracle_manager.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\claimslive\\views\\dbmanager\\indexoracle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\views\\dbmanager\\indexoracle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\claimslive\\controllers\\dbmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\controllers\\dbmanagercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\claimslive\\views\\dbconfiguration\\listoracle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C894E818-AF34-46CB-B23E-0B79881C632B}|ClaimsLive\\Axis.csproj|solutionrelative:claimslive\\views\\dbconfiguration\\listoracle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DBConfigurationConcrete.cs",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\Concrete\\DBConfigurationConcrete.cs",
+              "RelativeDocumentMoniker": "Concrete\\DBConfigurationConcrete.cs",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\Concrete\\DBConfigurationConcrete.cs",
+              "RelativeToolTip": "Concrete\\DBConfigurationConcrete.cs",
+              "ViewState": "AgIAAFUBAAAAAAAAAAAewHIBAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T06:33:56.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "header.css",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\assets\\NEW CSS\\css\\header.css",
+              "RelativeDocumentMoniker": "ClaimsLive\\assets\\NEW CSS\\css\\header.css",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\assets\\NEW CSS\\css\\header.css",
+              "RelativeToolTip": "ClaimsLive\\assets\\NEW CSS\\css\\header.css",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-30T06:14:52.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Query_History.js",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\assets\\JS\\Query_History.js",
+              "RelativeDocumentMoniker": "ClaimsLive\\assets\\JS\\Query_History.js",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\assets\\JS\\Query_History.js",
+              "RelativeToolTip": "ClaimsLive\\assets\\JS\\Query_History.js",
+              "ViewState": "AgIAADcCAAAAAAAAAAAAAEYCAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-29T12:19:04.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DBManualConfigurationController.cs",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Controllers\\DBManualConfigurationController.cs",
+              "RelativeDocumentMoniker": "ClaimsLive\\Controllers\\DBManualConfigurationController.cs",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Controllers\\DBManualConfigurationController.cs",
+              "RelativeToolTip": "ClaimsLive\\Controllers\\DBManualConfigurationController.cs",
+              "ViewState": "AgIAAN8nAAAAAAAAAAAowBApAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T12:18:47.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IndexoracleManual.cshtml",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Views\\DBManualConfiguration\\IndexoracleManual.cshtml",
+              "RelativeDocumentMoniker": "ClaimsLive\\Views\\DBManualConfiguration\\IndexoracleManual.cshtml",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Views\\DBManualConfiguration\\IndexoracleManual.cshtml",
+              "RelativeToolTip": "ClaimsLive\\Views\\DBManualConfiguration\\IndexoracleManual.cshtml",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFsAAABmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-29T12:14:44.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "style.css",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\assets\\NEW CSS\\css\\style.css",
+              "RelativeDocumentMoniker": "ClaimsLive\\assets\\NEW CSS\\css\\style.css",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\assets\\NEW CSS\\css\\style.css",
+              "RelativeToolTip": "ClaimsLive\\assets\\NEW CSS\\css\\style.css",
+              "ViewState": "AgIAAFQtAAAAAAAAAAAAAGktAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-29T09:40:57.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DBManagerController.cs",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Controllers\\DBManagerController.cs",
+              "RelativeDocumentMoniker": "ClaimsLive\\Controllers\\DBManagerController.cs",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Controllers\\DBManagerController.cs",
+              "RelativeToolTip": "ClaimsLive\\Controllers\\DBManagerController.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAIA7wCYBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T07:30:18.964Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DBConfigurationController.cs",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Controllers\\DBConfigurationController.cs",
+              "RelativeDocumentMoniker": "ClaimsLive\\Controllers\\DBConfigurationController.cs",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Controllers\\DBConfigurationController.cs",
+              "RelativeToolTip": "ClaimsLive\\Controllers\\DBConfigurationController.cs",
+              "ViewState": "AgIAAEoDAAAAAAAAAAAiwGEDAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T07:30:11.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IndexOracle.cshtml",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Views\\DBManager\\IndexOracle.cshtml",
+              "RelativeDocumentMoniker": "ClaimsLive\\Views\\DBManager\\IndexOracle.cshtml",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Views\\DBManager\\IndexOracle.cshtml",
+              "RelativeToolTip": "ClaimsLive\\Views\\DBManager\\IndexOracle.cshtml",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAqwH0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-29T07:29:12.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Listoracle.cshtml",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Views\\DBConfiguration\\Listoracle.cshtml",
+              "RelativeDocumentMoniker": "ClaimsLive\\Views\\DBConfiguration\\Listoracle.cshtml",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\Views\\DBConfiguration\\Listoracle.cshtml",
+              "RelativeToolTip": "ClaimsLive\\Views\\DBConfiguration\\Listoracle.cshtml",
+              "ViewState": "AgIAALEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-29T07:29:03.216Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IndexOracle_manager.js",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\assets\\JS\\IndexOracle_manager.js",
+              "RelativeDocumentMoniker": "ClaimsLive\\assets\\JS\\IndexOracle_manager.js",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\assets\\JS\\IndexOracle_manager.js",
+              "RelativeToolTip": "ClaimsLive\\assets\\JS\\IndexOracle_manager.js",
+              "ViewState": "AgIAAFwFAAAAAAAAAAAmwGsFAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-29T06:54:14.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ListOracle.js",
+              "DocumentMoniker": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\assets\\JS\\ListOracle.js",
+              "RelativeDocumentMoniker": "ClaimsLive\\assets\\JS\\ListOracle.js",
+              "ToolTip": "F:\\Vighnesh Narvekar\\Sarswat Bank\\Axis\\ClaimsLive\\assets\\JS\\ListOracle.js",
+              "RelativeToolTip": "ClaimsLive\\assets\\JS\\ListOracle.js",
+              "ViewState": "AgIAAFcEAAAAAAAAAAAuwGoEAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-29T06:52:51.367Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

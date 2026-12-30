@@ -1,0 +1,141 @@
+﻿
+@{
+    ViewBag.Title = "ChnagePassword";
+    Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+
+@using (Html.BeginForm("Index", "Employee", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+
+
+    <div class="justify-content-center">
+        <div id="Table_wrapper" class="Table_wrapper_list">
+            <div class="modal-dialog-centered">
+                <div class="modal-content mb-5">
+                    <div class="modal-body pt-3">
+                        <div class="d-flex flex-column text-center">
+                            <div class="row p-3" id="tow">
+                                <div class="tab-content">
+                                    <table id="grdTable" class="table table-bordered table-striped table-hover w-100">
+                                        <thead id="grdTable_head" class="table-header-primary"></thead>
+                                        <tbody id="grdTable_body"></tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Employee Modal -->
+    <div id="employeeModal" class="modal fade" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title">Employee Master</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+
+                <form id="employeeForm" autocomplete="off">
+                    @Html.AntiForgeryToken()
+
+                    <input type="hidden" id="EmployeeID" />
+                    <input type="hidden" id="actionType" value="INSERT" />
+
+                    <div class="modal-body">
+
+                        <div class="row">
+
+                            <!-- Employee Code -->
+                            <div class="col-md-6 mb-3">
+                                <label>Employee Code <span class="text-danger">*</span></label>
+                                <input type="text"
+                                       id="txtEmployeeCode"
+                                       class="form-control"
+                                       readonly />
+                            </div>
+
+                            <!-- Employee Name -->
+                            <div class="col-md-6 mb-3">
+                                <label>Employee Name <span class="text-danger">*</span></label>
+                                <input type="text"
+                                       id="txtEmployeeName"
+                                       class="form-control"
+                                       maxlength="200" />
+                            </div>
+
+                            <!-- Email -->
+                            <div class="col-md-6 mb-3">
+                                <label>Email ID <span class="text-danger">*</span></label>
+                                <input type="email"
+                                       id="txtEmailId"
+                                       class="form-control"
+                                       maxlength="200" />
+                            </div>
+
+                            <!-- Role -->
+                            <div class="col-md-6 mb-3">
+                                <label>Role <span class="text-danger">*</span></label>
+                                <select id="ddlRole" class="form-control">
+                                    <option value="">-- Select Role --</option>
+                                    <option value="Admin">Admin</option>
+                                    <option value="User">User</option>
+                                </select>
+                            </div>
+
+                            <!-- Database Language -->
+                            <div class="col-md-6 mb-3" id="divDatabaseLanguage">
+                                <label>Database Language <span class="text-danger">*</span></label>
+                                <select id="ddlDatabaseLanguage" class="form-control">
+                                    <option value="">-- Select Database Language --</option>
+                                    @foreach (var item in ViewBag.DatabaseLanguageList as List<SelectListItem>)
+                                    {
+                                        <option value="@item.Value">@item.Text</option>
+                                    }
+                                </select>
+                            </div>
+
+                            <!-- Status -->
+                            <div class="col-md-6 mb-3">
+                                <label>Status <span class="text-danger">*</span></label>
+                                <select id="ddlStatus" class="form-control">
+                                    <option value="1">Active</option>
+                                    <option value="0">Inactive</option>
+                                </select>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button"
+                                id="btnSaveEmployee"
+                                class="btn btn-primary">
+                            Save
+                        </button>
+
+                        <button type="button"
+                                class="btn btn-secondary"
+                                data-bs-dismiss="modal">
+                            Cancel
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+
+}
+
+
+
+<script src="~/assets/JS/EMPLOYEE_MASTER.js"></script>

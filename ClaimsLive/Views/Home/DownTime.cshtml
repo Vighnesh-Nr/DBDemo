@@ -1,0 +1,36 @@
+﻿
+@{
+    ViewBag.Title = "DownTime";
+    Layout = "~/Views/Shared/_Master.cshtml";
+}
+<h2>DownTime</h2>
+
+@if (TempData["DownTime"] != null)
+{
+    <div class="modal fade" id="downTimeModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title">Maintenance</h5>
+                </div>
+
+                <div class="modal-body">
+                    <span class="text-dark text-wrap">
+                        @TempData["DownTime"]
+                    </span>
+                </div>
+
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">OK</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var myModal = new bootstrap.Modal(document.getElementById('downTimeModal'));
+        myModal.show();
+    </script>
+}

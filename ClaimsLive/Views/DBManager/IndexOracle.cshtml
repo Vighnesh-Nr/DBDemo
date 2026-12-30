@@ -1,0 +1,287 @@
+﻿@{
+    ViewBag.Title = "IndexOracle";
+    Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+@using (Html.BeginForm("IndexOracle", "DBManager", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="justify-content-center">
+        <div id="Table_wrapper" class="Table_wrapper_list">
+            <div class="modal-dialog-centered">
+                <div class="modal-content modal-spacing">
+                    <div class="modal-body pt-3">
+                        <div class="d-flex flex-column text-center">
+                            <div class="row p-3" id="tow">
+                                <div class="col-md-12">
+
+
+                                    <ul class="nav nav-tabs">
+                                        <li class="nav-item">
+                                            <a class="nav-link active text-dark" id="claimApprovalTab" data-tab="claimApproval">  Manager Approval</a>
+                                        </li>
+                                        <li class="nav-item">
+                                            <a class="nav-link text-dark" id="claimAuditTab" data-tab="claimAudit">Manager Audit</a>
+                                        </li>
+                                    </ul>
+
+
+
+                                    <div class="tab-content">
+                                        <div id="claimApprovalContent" class="tab-content-style" role="tabpanel" aria-labelledby="claimApprovalTab">
+
+                                            <table id="grdTableApproval" class="table table-bordered  table-hover w-100">
+                                                <thead id="grdTableApproval_head" class="table-header-primary"></thead>
+                                                <tbody id="grdTableApproval_body"></tbody>
+                                            </table>
+                                        </div>
+
+                                        <div id="claimAuditContent" class="tab-content-style" role="tabpanel" aria-labelledby="claimAuditTab" hidden>
+
+                                            <table id="grdTableAudit" class="table table-bordered table-striped table-hover w-100">
+                                                <thead id="grdTableAudit_head" class="table-header-primary"></thead>
+                                                <tbody id="grdTableAudit_body"></tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+
+
+
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+
+<!-- CHILD QUERY HISTORY MODAL -->
+
+<div class="modal fade" id="childQueryModal" tabindex="-1">
+
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header text-white bg-primary">
+
+                <h5 class="modal-title" id="childQueryModalLabel">
+                    Query Activity Details
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <div class="tab-pane font-weight-bold mt-2 text-dark">
+
+
+                    <div class="table-responsive">
+                        <table id="grdChildQuery"
+                               class="table table-bordered table-hover w-100">
+                            <thead></thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+
+
+                </div>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <div id="managerActionButtons" style="display:none;">
+
+                    <button type="button"
+                            class="btn btn-success"
+                            id="btnApprove">
+                        Approve
+                    </button>
+
+                    <button type="button"
+                            class="btn btn-danger"
+                            id="btnReject">
+                        Reject
+                    </button>
+
+                </div>
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FULL QUERY / ERROR MESSAGE MODAL -->
+
+
+<div class="modal fade" id="childTextModal"
+     tabindex="-1" aria-hidden="true">
+
+    <div class="modal-dialog modal-xl modal-dialog-centered">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title" id="childTextTitle">
+                    Full Query Details
+                </h5>
+
+                <button type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal">
+                </button>
+
+            </div>
+
+            <div class="modal-body">
+
+                <pre id="childTextContent"
+                     class="child-query-pre"></pre>
+
+            </div>
+
+            <div class="modal-footer">
+
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Query Details Modal -->
+<div class="modal fade"
+     id="dataModal"
+     tabindex="-1"
+     aria-labelledby="dataModalLabel"
+     aria-hidden="true"
+     data-backdrop="static"
+     data-keyboard="false">
+
+    <div class="modal-dialog custom-modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+
+                <h5 class="modal-title text-dark"
+                    id="dataModalLabel">
+                    Query Details
+                </h5>
+
+            </div>
+
+            <div class="modal-body">
+
+                <p id="queryDetails"
+                   class="text-dark text-wrap">
+                </p>
+
+                <p id="Remark"
+                   class="text-dark text-wrap">
+                </p>
+
+                <p id="ERRORMESSAGE"
+                   class="text-dark text-wrap">
+                </p>
+
+                <p id="query_reason"
+                   class="text-dark text-wrap">
+                </p>
+
+            </div>
+
+            <div class="modal-footer">
+                <button type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Close
+                </button>
+
+
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+<!-- Hidden Controller URLs -->
+<!-- Approval Column URL -->
+<input type="hidden"
+       id="bindApproval"
+       value="@Url.Action("BindOracle", "DBManager")" />
+
+<!-- Audit Column URL -->
+<input type="hidden"
+       id="bindAudit"
+       value="@Url.Action("BindAuditOracle", "DBManager")" />
+
+<!-- Approval Grid URL -->
+<input type="hidden"
+       id="bindApprovalGrid"
+       value="@Url.Action("BindGridviewOracle", "DBManager")" />
+
+<!-- Audit Grid URL -->
+<input type="hidden"
+       id="bindAuditGrid"
+       value="@Url.Action("BindGridviewAuditOracle", "DBManager")" />
+
+<!-- Approval Details URL -->
+<input type="hidden"
+       id="getApprovalDetails"
+       value="@Url.Action("GetQueryDetailsOracle", "DBManager")" />
+
+<!-- Audit Details URL -->
+<input type="hidden"
+       id="getAuditDetails"
+       value="@Url.Action("GetQueryDetailsOracle", "DBConfiguration")" />
+
+<!-- Manager Action URL -->
+<input type="hidden"
+       id="managerView"
+       value="@Url.Action("ManagerViewOracle", "DBManager")" />
+
+<!-- Download URL -->
+<input type="hidden"
+       id="downloadFile"
+       value="@Url.Action("DownloadFileOracle_ForSpool", "DBManager")" />
+
+<!-- Logout URL -->
+<input type="hidden"
+       id="logout"
+       value="@Url.Action("Logout", "Login")" />
+
+<!-- External JavaScript -->
+<script src="@Url.Content("~/assets/JS/IndexOracle_manager.js")"></script>

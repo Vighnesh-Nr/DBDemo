@@ -1,0 +1,43 @@
+﻿@*@model Models.DBAddress
+@using Newtonsoft.Json
+
+<option value="">-- Select SID Name --</option>
+@if (ViewBag.DBSId != null)
+{
+    var a = 0;
+    foreach (var item in ViewBag.DBSId)
+    {
+        <option value="@a">@item.Text</option>
+        a++;
+    }
+}
+else
+{
+    <option value="">-- Database Name Not Found --</option>
+}
+
+
+<script>
+$(document).ready(function () {
+
+
+
+  @if (ViewBag.ErrorMessage != null)
+   {
+       <text>
+           Swal.fire({
+               icon: 'error',
+               title: 'Error',
+               text: '@ViewBag.ErrorMessage',
+               confirmButtonText: 'OK'
+           });
+       </text>
+   }
+
+
+
+
+
+
+});
+</script>*@

@@ -1,0 +1,85 @@
+﻿
+@{
+    ViewBag.Title = "Listoracle";
+    Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+
+
+@using (Html.BeginForm("Listoracle", "DBConfiguration", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+
+
+    <div class="justify-content-center">
+        <div id="Table_wrapper" class="Table_wrapper_list">
+            @* Use Bootstrap's d-none for hiding *@
+            <div class="modal-dialog-centered">
+                <div class="modal-content mb-5">
+                    @* margin-bottom: 50px *@
+                    <div class="modal-body pt-3">
+                        <div class="d-flex flex-column text-center">
+                            <div class="row p-3" id="tow">
+                                <ul class="nav nav-tabs">
+                                    <li class="nav-item">
+                                        <a class="nav-link active text-dark" id="UserAllocationTab" data-tab="UserAllocation">User Allocation</a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link text-dark" id="UserAuditTab" data-tab="UserAudit">User Audit</a>
+                                    </li>
+                                </ul>
+
+                                <div class="tab-content">
+                                    <div id="UserAllocationContent" class="tab-pane active font-weight-bold mt-2 text-dark">
+                                        <table id="grdTableUserAllocation" class="table table-bordered  table-hover w-100">
+                                            <thead id="grdTableUserAllocation_head" class="table-header-primary"></thead>
+                                            <tbody id="grdTableUserAllocation_body"></tbody>
+                                        </table>
+                                    </div>
+
+                                    <div id="UserAuditContent" class="tab-pane font-weight-bold mt-2 text-dark">
+                                        <table id="grdTableAudit" class="table table-bordered table-striped table-hover w-100">
+                                            <thead id="grdTableAudit_head" class="table-header-primary"></thead>
+                                            <tbody id="grdTableAudit_body"></tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div> <!-- #tow -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+}
+
+
+<div class="modal fade" id="dataModal" tabindex="-1" aria-labelledby="dataModalLabel" aria-hidden="true" data-bs-backdrop="static" data-bs-keyboard="false">
+    <div class="modal-dialog custom-modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title text-dark" id="dataModalLabel">Query Details</h5>
+
+                <!-- Optional Close (X) -->
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+
+            <div class="modal-body">
+                <p id="queryDetails" class="text-dark text-wrap"></p>
+                <p id="Remark" class="text-dark text-wrap"></p>
+                <p id="ERRORMESSAGE" class="text-dark text-wrap"></p>
+                <p id="query_reason" class="text-dark text-wrap"></p>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="~/assets/JS/ListOracle.js"></script>
+
+

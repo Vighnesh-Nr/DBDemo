@@ -1,0 +1,160 @@
+﻿
+@{
+    ViewBag.Title = "Indexoracle";
+    Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+@using (Html.BeginForm("InsertQueryOracle", "DBConfiguration", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+
+
+    <div class="justify-content-center Table_wrapper_list">
+        <center>
+            <div class="col-md-8">
+                <div class="custom-modal-wrapper">
+                    <div class="modal-dialog-lg" role="document">
+                        <div class="modal-content custom--modal box_eft">
+                            <div class="modal-body modal-body-padding-top">
+
+                                <div class="form-title text-center">
+                                    <h4 class="txt_hdr text-center">
+                                        <span>Database Configuration</span>
+                                    </h4>
+                                </div>
+
+                                <div id="radioDiv">
+                                    <div class="d-flex justify-content-center radio--set">
+                                        <div class="form-check">
+                                            <input class="form-check-input"
+                                                   type="radio"
+                                                   name="queryType"
+                                                   id="dmldata"
+                                                   value="DML"
+                                                   checked>
+                                            <label class="form-check-label radiobtn" for="dmldata">DML</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex flex-column text-center">
+                                    <div class="col-md-12">
+                                        <label>Execute query :</label>
+                                        <label>Note :</label>
+                                        <label id="queryNote" class="text-danger float-left"></label>
+
+                                        <textarea id="txtareaQuery">@Html.Raw(ViewBag.Query1)</textarea>
+                                    </div>
+
+                                    <div id="divReason" class="col-md-12">
+                                        <label>Query Reason :</label>
+                                        <textarea id="txtqueryReason" class="form-control query-reason-box"></textarea>
+                                        <small id="error-message" class="text-danger d-none">Please enter Reason</small>
+                                    </div>
+
+                                    <div id="radioDivContainer">
+                                        <div id="radioDivhidd" class="col-md-12">
+                                            <label>Ticket Id :</label>
+                                            <input type="text"
+                                                   id="TicketInput"
+                                                   class="form-control ticket-input-box"
+                                                   maxlength="10"
+                                                   placeholder="Enter value"
+                                                   required>
+                                            <small id="ticket-error-message" class="text-danger d-none">
+                                                Please enter valid value
+                                            </small>
+                                        </div>
+                                    </div>
+
+                                    <div class="col-md-12 p-2 text-center">
+                                        <input type="button" class="btn login_btn btn-primary w-auto" id="btnSubmit" value="Submit" />
+                                        <input type="button" class="btn login_btn btn-primary w-auto hidden-btn" id="btnapprove" value="Sent" />
+                                        <input type="button" class="btn login_btn btn-primary w-auto hidden-btn" id="btnprocess" value="Processing..." />
+                                        @*<input type="button" class="btn login_btn btn-primary w-auto" id="btnBack" value="Back" />*@
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </center>
+
+        <div id="grdTable_hide" class="full-width-container">
+            <div id="Table_wrapper" class="col-md-12">
+                <div class="modal-dialog-centered">
+                    <div class="modal-content modal-content-bottom-spacing">
+                        <div class="modal-body pt-3">
+                            <div class="row p-3" id="tow">
+                                <div class="col-md-12">
+                                    <table id="grdTable" class="table table-bordered table-striped table-hover m-auto w-100">
+                                        <thead id="grdTable_head" class="table-header-custom"></thead>
+                                        <tbody id="grdTable_body" class="table-body-custom"></tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <input type="hidden" id="hiddenTableName" />
+
+        <div id="confirmationModal"
+             class="modal fade"
+             tabindex="-1"
+             role="dialog"
+             aria-labelledby="confirmationModalLabel"
+             aria-hidden="true"
+             data-bs-backdrop="static"
+             data-bs-keyboard="false">
+
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="confirmationModalLabel">
+                            <p class="text-dark">Execution Confirmation</p>
+                        </h5>
+                    </div>
+
+                    <div class="modal-body confirmation-modal-body">
+                        <p class="text-dark">Do you want to commit or rollback the changes?</p>
+                        <div id="affectedRowsList"></div>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="button" id="confirmTransaction" class="btn btn-primary" disabled>Commit</button>
+                        <button type="button" id="rollbackTransaction" class="btn btn-primary" disabled>Rollback</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script src="~/assets/JS/IndexOracle.js"></script>
+    <input type="hidden" id="viewStatus" value="@ViewBag.Status" />
+
+    <input type="hidden" id="query2" value="@ViewBag.Query2" />
+    <input type="hidden" id="commandType" value="@ViewBag.Command_type" />
+    <input type="hidden" id="queryId" value="@ViewBag.queryId" />
+    <input type="hidden" id="ticketId" value="@ViewBag.TICKETID" />
+    <input type="hidden" id="statusVal" value="@ViewBag.Status" />
+    <input type="hidden" id="DB_LANGUAGE_ID" value="@ViewBag.DB_LANGUAGE_ID" />
+
+    <input type="hidden" id="listOracleUrl" value="@Url.Action("Listoracle","DBConfiguration")" />
+    <input type="hidden" id="logoutUrl" value="@Url.Action("Logout","Login")" />
+
+
+    <input type="hidden" id="validateOracleQueryUrl" value="@Url.Action("ValidateOracleQuery","DBConfiguration")" />
+    <input type="hidden" id="validateOracleTablesUrl" value="@Url.Action("ValidateOracleTables","DBConfiguration")" />
+    <input type="hidden" id="insertQueryOracleUrl" value="@Url.Action("InsertQueryOracle","DBConfiguration")" />
+
+    <input type="hidden" id="successPageUrl" value="@Url.Action("SuccessPage","Login")" />
+
+
+
+}
+

@@ -1,0 +1,265 @@
+
+    .calendar {
+        max-width: 100%;
+        /*width: 400px;*/
+        margin: 20px auto;
+        background-color: #ffffff;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+    }
+
+    .calendar-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        position: relative;
+		    background: #f7f6d2;
+    }
+
+
+    .calendar-header h4 {
+        margin: 0;
+        font-size: 16px;
+        cursor: pointer;font-weight: 400;
+		    width: 87%;
+    text-align: center;
+    }
+
+    .calendar-header button {
+        background: none;
+        border: none;
+       
+        font-size: 1.5rem;
+        cursor: pointer;
+		    outline: none;
+    }
+
+    .month-panel {
+        position: absolute;
+        top: 40px;
+        left: 50%;
+        transform: translateX(-50%);
+        background-color: #f7f6d2;
+        border: 1px solid #ddd;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        padding: 10px;
+        display: none; /* Hidden by default */
+        z-index: 10;
+		width:70%;
+    }
+
+    .month-panel div {
+        padding: 5px;
+        cursor: pointer;
+    }
+	
+	
+	
+	
+	
+	
+.month-panel div:hover {
+        background-color: #5bad3f;
+    color: #fff;
+    border-radius: 10px;
+    padding: 5px 10px;
+    }
+
+    .calendar-weekdays, .calendar-days {
+        display: flex;
+        flex-wrap: wrap;
+        padding: 10px;
+    }
+
+    .calendar-weekdays, .calendar-days {
+    display: flex;
+    flex-wrap: wrap;
+     <!-- justify-content: space-between; Ensures items are evenly spaced -->
+	 margin:2px;
+    gap: 2px; /* Adds a gap between the elements */
+    padding: 10px;
+}
+
+.calendar-weekdays div, .calendar-days div {
+    flex: 1 0 calc(14.28% - 2px); /* Flex items adjust responsively */
+    max-width: calc(14.28% - 2px); /* Ensure max-width aligns with spacing */
+    text-align: center;
+    padding: 5px 0;
+    border-radius: 50px;
+    font-weight: 400;
+    font-size: 13px;
+    box-sizing: border-box; /* Includes padding and gap in size calculations */
+}
+
+.calendar-days div.empty {
+    visibility: hidden; /* Keeps the grid intact without breaking rows */
+}
+
+.calendar-weekdays div {
+    font-weight: bold;
+    color: #007bff;
+}
+
+/* Adjust for smaller devices */
+@media (max-width: 576px) {
+    .calendar-header h4 {
+        font-size: 1rem;
+    }
+
+    .calendar-weekdays div, .calendar-days div {
+        font-size: 11px; /* Smaller font size for mobile */
+    }
+}
+
+	
+	
+
+    .calendar-weekdays div {
+       
+		    font-weight: 500;
+    color: #8b8b8b;
+    }
+
+    .calendar-days div.gray {
+        background-color: #f7f7f7;
+        color: black;
+        pointer-events: none;
+    }
+
+    .calendar-days div.green {
+        background-color: #5bad3f;
+        color: white;
+    }
+	.calendar-days div.green:hover {
+        background-color: #5bad3f;
+        color: #fff;
+    }
+
+    .calendar-days div.red {
+           background-color: #ffcaca;
+    }
+
+    .calendar-days div.skyblue {
+        background-color: #d3f0fb;
+        color: #000;
+    }
+
+    .calendar-days div.violet {
+        background-color: #f3c0f3;
+  
+    }
+
+    .calendar-days div:hover {
+        background-color: #e2e6ea;
+    }
+
+    .calendar-days div.selected {
+        background: purple;
+        color: #fff;
+    }
+
+    .calendar-days div.empty {
+        pointer-events: none;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 576px) {
+        .calendar-header h4 {
+            font-size: 1rem;
+        }
+
+        .calendar-days div {
+            font-size: 11px;
+        }
+    }
+	
+	
+	.calendar-days div.yellow {
+    background-color: #f7e775;
+    color: black;
+    
+    border-radius: 50px; /* Optional for rounded appearance */
+}
+
+	
+	
+	.calendar-section {
+        max-width: 100%;
+        width: 400px;
+        margin: 20px auto;
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    .calendar-section .section-box {
+        
+		flex: 1 0 calc(20% - 10px);
+    max-width: calc(20% - 10px);
+    height: 35px;
+    /* text-align: center; */
+    background-color: #fafafa;
+    padding: 7px;
+    /* margin: 5px; */
+    border-radius: 0px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+
+    }
+
+    .calendar-section .section-box h6 {
+           font-weight: 750;
+    font-size: 9px;
+    margin-bottom: 8px;
+    text-align: left;
+    }
+
+    .calendar-section .section-box p {
+        font-size: 12px;
+        margin: 0;
+    }
+
+    @media (max-width: 576px) {
+        .calendar-section .section-box {
+            flex: 1 0 calc(50% - 10px);
+           <!-- max-width: calc(50% - 10px);-->
+        }
+    }
+	
+	.absent{
+	background: #ffcaca;
+    width: 15px;
+    height: 8px;
+    border-radius: 50px;
+	}
+	
+	.present{
+	background: #d3f0fb;
+    width: 15px;
+    height: 8px;
+    border-radius: 50px;
+	}
+	
+	.leaves{
+	background: #f3c0f3;
+    width: 15px;
+    height: 8px;
+    border-radius: 50px;
+	}
+	
+	.holidays{
+	background: #f7e775;
+    width: 15px;
+    height: 8px;
+    border-radius: 50px;
+	}
+	
+	.today_date{
+	background: #5bad3f;
+    width: 15px;
+    height: 8px;
+    border-radius: 50px;
+	}
+	
+
+
+

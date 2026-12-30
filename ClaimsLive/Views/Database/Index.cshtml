@@ -1,0 +1,117 @@
+﻿@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_Master.cshtml";
+}
+
+
+@using (Html.BeginForm("Index", "Database", FormMethod.Post))
+{
+    @Html.AntiForgeryToken()
+
+    <div class="justify-content-center">
+        <div id="Table_wrapper" class="Table_wrapper_list">
+            @* Use Bootstrap's d-none for hiding *@
+            <div class="modal-dialog-centered">
+                <div class="modal-content mb-5">
+                    @* margin-bottom: 50px *@
+                    <div class="modal-body pt-3">
+                        <div class="d-flex flex-column text-center">
+                            <div class="row p-3" id="tow">
+                                <div class="tab-content">
+                                    <table id="grdTable" class="table table-bordered table-striped table-hover w-100">
+                                        <thead id="grdTable_head" class="table-header-primary"></thead>
+                                        <tbody id="grdTable_body"></tbody>
+                                    </table>
+                                </div>
+                            </div> <!-- #tow -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+}
+
+
+
+
+
+
+<!-- Add / Edit Master Database Language Modal -->
+<div class="modal fade" id="addDatabaseModal" tabindex="-1" aria-labelledby="addDatabaseModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <!-- Header -->
+            <div class="modal-header">
+                <h5 class="modal-title" id="addDatabaseModalLabel">
+                    Add Master Database Language
+                </h5>
+
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+
+                @Html.AntiForgeryToken()
+
+                <input type="hidden" id="DBID" />
+                <input type="hidden" id="ActionType" value="INSERT" />
+
+                <div class="mb-3">
+                    <label for="DBLanguage" class="form-label">
+                        Database Language <span class="text-danger">*</span>
+                    </label>
+                    <input type="text"
+                           id="DBLanguage"
+                           class="form-control"
+                           maxlength="100"
+                           autocomplete="off"
+                           placeholder="Enter Database Language" />
+                </div>
+
+                <div class="mb-3">
+                    <label for="Status" class="form-label">
+                        Status <span class="text-danger">*</span>
+                    </label>
+
+                    <select id="Status" name="Status" class="form-select">
+                        <option value="">-- Select Status --</option>
+                        <option value="1">Active</option>
+                        <option value="0">Inactive</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer">
+                <button type="button"
+                        id="btnCancel"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                    Cancel
+                </button>
+
+                <button type="button"
+                        id="btnSave"
+                        class="btn btn-primary">
+                    Save
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+
+
+
+
+
+<script src="~/assets/JS/DatabaseLanguage.js"></script>
+

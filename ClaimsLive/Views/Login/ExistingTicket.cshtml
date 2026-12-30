@@ -1,0 +1,63 @@
+﻿@{
+    ViewBag.Title = ViewBag.Title;
+
+}
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewBag.Title</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="~/assets/NEW CSS/img/favicon.png" />
+   <!-- SweetAlert2 -->
+    <script src="~/Scripts/sweetalert2@11.js"></script>
+
+    <link href="~/assets/NEW CSS/css/style.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-lg-6 col-md-8">
+
+                <div class="card logout-card shadow-lg border-0">
+
+                    <div class="card-body text-center py-5">
+
+                        <div class="logout-icon">
+                            @ViewBag.Icon
+                        </div>
+
+                        <h2 class="logout-title">
+                            @ViewBag.Title
+                        </h2>
+
+                        <p class="logout-text">
+                            @ViewBag.Message
+                        </p>
+                        <button type="button"
+                                id="btnCloseTab"
+                                class="btn btn-danger btn-lg rounded-pill px-5 mt-3">
+                            ❌ Close
+                        </button>
+                        <div id="closeMessage" class="close-message" hidden>
+                            Please close this browser tab.
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="~/assets/JS/ErrorMissingClaims.js"></script>
+
+
+
+</body>
+</html>
+
+
+
